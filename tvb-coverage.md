@@ -1,24 +1,27 @@
-# TVB coverage — 2026-12-11T04:25:47Z
+# TVB coverage — 2026-12-11T04:36:19Z
 
-tvb-yt.json: **1110 series** (previous file: 1892); new additions: 0; removed: 782 (dedupe: 774)
+tvb-yt.json: **1113 series** (previous file: 1110); new additions: 3; removed: 0 (dedupe: 779)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
-| TVB_Vietnam | 1373 | 1031 | 342 | 4 |
+| TVB_Vietnam | 1375 | 1032 | 343 | 2 |
 | tvbsitcomvietnam | 14 | 11 | 3 | 0 |
-| tvb_kenhkinhdien | 158 | 17 | 141 | 2 |
+| tvb_kenhkinhdien | 160 | 19 | 141 | 0 |
 | tvbtuyentapdacsac | 339 | 33 | 306 | 0 |
-| tvbduyentinh | 95 | 3 | 92 | 2 |
+| tvbduyentinh | 97 | 3 | 94 | 0 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
-| tvblivecung | 162 | 9 | 153 | 2 |
+| tvblivecung | 164 | 9 | 155 | 0 |
 
 Exclusion reasons (all channels):
-- dedupe: 774
+- dedupe: 779
 - filter: 263
 
-## New additions (0)
+## New additions (3)
+- [gold/TVB_Vietnam] Lộc Đỉnh Ký — 45 eps (PLirxsEkduv0OXIZHCG57G_j-mVahMFWOd)
+- [free/tvb_kenhkinhdien] Tòa Án Lương Tâm 1994 — 30 eps (PLlKb8qJcRPIaBirTjh-aOm1jHKIE0Lsj6)
+- [free/tvb_kenhkinhdien] Miêu Thúy Hoa — 20 eps (PLlKb8qJcRPIaVCyaxY--VZaxKI-tJnMLB)
 
-## Dedupe (774 copies collapsed)
+## Dedupe (779 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/tvb_kenhkinhdien] Sát Thủ Phục Thù 4K → kept PLH1CuQqBbwYQ (TVB_Vietnam/gold)
@@ -139,15 +142,15 @@ Exclusion reasons (all channels):
 - [free/TVB_Vietnam] Chuyện Về Zombie → kept PLirxsEkduv0Os_9eyx2WCDT-uk-70GzJl (TVB_Vietnam/gold)
 - [free/TVB_Vietnam] Mã Vĩnh Trinh: Tranh Bá Bến Thượng Hải → kept PLirxsEkduv0O312qKShs-T-HGypxrh1HE (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Tình Như Sóng Biển → kept PLirxsEkduv0OG7EuFIQiiWt2DzG8Ukv9q (TVB_Vietnam/gold)
-- … and 654 more (full list in tvb-coverage.json)
+- … and 659 more (full list in tvb-coverage.json)
 - KEPT SEPARATE: toa an luong tam (1994): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: than dieu dai hiep (1983): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: ma nu si tinh (None): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 
-TMDB matches carried over from the previous published file (the local snapshot could not reproduce them): 26 — pid list in tvb-coverage.json
+TMDB matches carried over from the previous published file (the local snapshot could not reproduce them): 16 — pid list in tvb-coverage.json
 
 ## Cross-check vs the app catalogue snapshot
-Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (found on a TVB channel but not in the file: 14; không có trên YouTube TVB: 151)
+Resolved titles: 803; claimed by a series in the file: 639; unclaimed: 164 (found on a TVB channel but not in the file: 14; không có trên YouTube TVB: 150)
 - FOUND-NOT-IN-FILE: Tây Du Ký (tmdb 13922): PLVY6WCT1_gMXa0jXzHcssqiv5MZIvkaRj [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Mất Dấu (tmdb 75117): PLVY6WCT1_gMUbwsEhfsmiuVdxg2Qw89Vp [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXZmonx2b_oO5IhdBOLy17_ [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Anh Hùng Xạ Điêu (tmdb 104): PLVY6WCT1_gMVib5J38erOZfHCcJ4JLWF_ [clips/tvbtuyentapdacsac]
@@ -163,6 +166,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 3 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 4 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: 2026-12-11T03:20:00Z (per-channel findings in tvb-coverage.json)
+Loose-video probe: no probe results available for this run.
