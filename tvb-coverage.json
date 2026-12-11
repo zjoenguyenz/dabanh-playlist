@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T13:01:38Z",
+ "generatedAt": "2026-12-11T19:01:51Z",
  "forFile": "tvb-yt.json",
- "fileGeneratedAt": "2026-12-11T13:01:38Z",
+ "fileGeneratedAt": "2026-12-11T19:01:51Z",
  "seriesInFile": 1112,
  "seriesInPreviousFile": 1112,
  "guard": {
@@ -8549,7 +8549,7 @@
     "title": "Phong Cách Đàn Ông",
     "channel": "tvbduyentinh",
     "tier": "free",
-    "episodes": 7,
+    "episodes": 8,
     "keptPid": "PLNvZgSiHfE3I",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -19093,12 +19093,28 @@
  "warnings": {
   "suspiciousPartialFetches": [
    {
+    "pid": "PLf9R6EtlG0c4",
+    "tier": "free",
+    "channel": "tvbsitcomvietnam",
+    "title": "Mái Ấm Gia Đình Phần 2",
+    "episodeCount": 96,
+    "fetched": 59
+   },
+   {
     "pid": "PLVY6WCT1_gMUqJh_hNp2tkQTf_Px0HtUM",
     "tier": "free",
     "channel": "tvbtuyentapdacsac",
     "title": "Danh Tiếng Gia Tộc II",
     "episodeCount": 46,
     "fetched": 40
+   },
+   {
+    "pid": "PLSGhKSrtMCyA",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Phong Cách Đàn Ông",
+    "episodeCount": 20,
+    "fetched": 8
    },
    {
     "pid": "PLrc2zkv68n0UFqAb6IhVB7SCaSA_2kqLP",
