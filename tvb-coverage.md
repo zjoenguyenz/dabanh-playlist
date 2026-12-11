@@ -1,12 +1,12 @@
-# TVB coverage — 2026-12-11T11:17:58Z
+# TVB coverage — 2026-12-11T13:01:38Z
 
-tvb-yt.json: **1112 series** (previous file: 1113); new additions: 0; removed: 1 (dedupe: 772)
+tvb-yt.json: **1112 series** (previous file: 1112); new additions: 0; removed: 0 (dedupe: 772)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
 | TVB_Vietnam | 1373 | 1032 | 341 | 2 |
 | tvbsitcomvietnam | 14 | 11 | 3 | 0 |
-| tvb_kenhkinhdien | 158 | 18 | 140 | 1 |
+| tvb_kenhkinhdien | 158 | 18 | 140 | 0 |
 | tvbtuyentapdacsac | 339 | 33 | 306 | 0 |
 | tvbduyentinh | 95 | 3 | 92 | 0 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
@@ -163,6 +163,6 @@ Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 43 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 3 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
 Loose-video probe: 2026-12-11T11:13:20Z (per-channel findings in tvb-coverage.json)
