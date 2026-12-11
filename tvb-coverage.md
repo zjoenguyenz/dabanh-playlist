@@ -1,6 +1,6 @@
-# TVB coverage — 2026-12-11T04:36:19Z
+# TVB coverage — 2026-12-11T07:01:56Z
 
-tvb-yt.json: **1113 series** (previous file: 1110); new additions: 3; removed: 0 (dedupe: 779)
+tvb-yt.json: **1113 series** (previous file: 1113); new additions: 0; removed: 0 (dedupe: 779)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
@@ -16,10 +16,7 @@ Exclusion reasons (all channels):
 - dedupe: 779
 - filter: 263
 
-## New additions (3)
-- [gold/TVB_Vietnam] Lộc Đỉnh Ký — 45 eps (PLirxsEkduv0OXIZHCG57G_j-mVahMFWOd)
-- [free/tvb_kenhkinhdien] Tòa Án Lương Tâm 1994 — 30 eps (PLlKb8qJcRPIaBirTjh-aOm1jHKIE0Lsj6)
-- [free/tvb_kenhkinhdien] Miêu Thúy Hoa — 20 eps (PLlKb8qJcRPIaVCyaxY--VZaxKI-tJnMLB)
+## New additions (0)
 
 ## Dedupe (779 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)

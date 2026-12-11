@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-11T04:36:19Z",
+ "generatedAt": "2026-12-11T07:01:56Z",
  "forFile": "tvb-yt.json",
- "fileGeneratedAt": "2026-12-11T04:36:18Z",
+ "fileGeneratedAt": "2026-12-11T07:01:55Z",
  "seriesInFile": 1113,
- "seriesInPreviousFile": 1110,
+ "seriesInPreviousFile": 1113,
  "guard": {
   "tripped": false,
   "channels": []
@@ -8440,29 +8440,7 @@
    "inFile": true
   }
  ],
- "newAdditions": [
-  {
-   "pid": "PLirxsEkduv0OXIZHCG57G_j-mVahMFWOd",
-   "title": "Lộc Đỉnh Ký",
-   "channel": "TVB_Vietnam",
-   "tier": "gold",
-   "episodes": 45
-  },
-  {
-   "pid": "PLlKb8qJcRPIaBirTjh-aOm1jHKIE0Lsj6",
-   "title": "Tòa Án Lương Tâm 1994",
-   "channel": "tvb_kenhkinhdien",
-   "tier": "free",
-   "episodes": 30
-  },
-  {
-   "pid": "PLlKb8qJcRPIaVCyaxY--VZaxKI-tJnMLB",
-   "title": "Miêu Thúy Hoa",
-   "channel": "tvb_kenhkinhdien",
-   "tier": "free",
-   "episodes": 20
-  }
- ],
+ "newAdditions": [],
  "removedFromFile": [],
  "dedupe": {
   "removed": [
@@ -19248,14 +19226,6 @@
  "warnings": {
   "suspiciousPartialFetches": [
    {
-    "pid": "PLb5rx0NzV9AA",
-    "tier": "free",
-    "channel": "TVB_Vietnam",
-    "title": "Thử Thách Nghiệt Ngã (phần 1)",
-    "episodeCount": 51,
-    "fetched": 6
-   },
-   {
     "pid": "PLVY6WCT1_gMUqJh_hNp2tkQTf_Px0HtUM",
     "tier": "free",
     "channel": "tvbtuyentapdacsac",
@@ -19278,6 +19248,14 @@
     "title": "Phim điện ảnh Mei Ah",
     "episodeCount": 159,
     "fetched": 94
+   },
+   {
+    "pid": "PL__iePJoW80Lt4DlzjZMTJhCsLBY2q-E6",
+    "tier": "free",
+    "channel": "rapphimso9",
+    "title": "TVB Movie",
+    "episodeCount": 257,
+    "fetched": 172
    }
   ]
  },
