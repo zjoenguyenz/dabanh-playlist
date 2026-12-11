@@ -1,24 +1,24 @@
-# TVB coverage — 2026-12-11T07:01:56Z
+# TVB coverage — 2026-12-11T11:17:58Z
 
-tvb-yt.json: **1113 series** (previous file: 1113); new additions: 0; removed: 0 (dedupe: 779)
+tvb-yt.json: **1112 series** (previous file: 1113); new additions: 0; removed: 1 (dedupe: 772)
 
 | channel | playlists on YouTube | in file | excluded | gone from tab |
 |---|---|---|---|---|
-| TVB_Vietnam | 1375 | 1032 | 343 | 2 |
+| TVB_Vietnam | 1373 | 1032 | 341 | 2 |
 | tvbsitcomvietnam | 14 | 11 | 3 | 0 |
-| tvb_kenhkinhdien | 160 | 19 | 141 | 0 |
+| tvb_kenhkinhdien | 158 | 18 | 140 | 1 |
 | tvbtuyentapdacsac | 339 | 33 | 306 | 0 |
-| tvbduyentinh | 97 | 3 | 94 | 0 |
+| tvbduyentinh | 95 | 3 | 92 | 0 |
 | rapphimso9 | 4 | 4 | 0 | 0 |
-| tvblivecung | 164 | 9 | 155 | 0 |
+| tvblivecung | 162 | 9 | 153 | 0 |
 
 Exclusion reasons (all channels):
-- dedupe: 779
+- dedupe: 772
 - filter: 263
 
 ## New additions (0)
 
-## Dedupe (779 copies collapsed)
+## Dedupe (772 copies collapsed)
 - [members/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/TVB_Vietnam] Đối Tác Hôn Nhân → kept PLIUQoPEXR_es (TVB_Vietnam/gold)
 - [free/tvb_kenhkinhdien] Sát Thủ Phục Thù 4K → kept PLH1CuQqBbwYQ (TVB_Vietnam/gold)
@@ -139,7 +139,7 @@ Exclusion reasons (all channels):
 - [free/TVB_Vietnam] Chuyện Về Zombie → kept PLirxsEkduv0Os_9eyx2WCDT-uk-70GzJl (TVB_Vietnam/gold)
 - [free/TVB_Vietnam] Mã Vĩnh Trinh: Tranh Bá Bến Thượng Hải → kept PLirxsEkduv0O312qKShs-T-HGypxrh1HE (TVB_Vietnam/gold)
 - [free/tvbduyentinh] Tình Như Sóng Biển → kept PLirxsEkduv0OG7EuFIQiiWt2DzG8Ukv9q (TVB_Vietnam/gold)
-- … and 659 more (full list in tvb-coverage.json)
+- … and 652 more (full list in tvb-coverage.json)
 - KEPT SEPARATE: toa an luong tam (1994): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: than dieu dai hiep (1983): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
 - KEPT SEPARATE: ma nu si tinh (None): same title+year matched to different tmdbIds (different films sharing a name) — kept separate
@@ -147,7 +147,7 @@ Exclusion reasons (all channels):
 TMDB matches carried over from the previous published file (the local snapshot could not reproduce them): 16 — pid list in tvb-coverage.json
 
 ## Cross-check vs the app catalogue snapshot
-Resolved titles: 803; claimed by a series in the file: 639; unclaimed: 164 (found on a TVB channel but not in the file: 14; không có trên YouTube TVB: 150)
+Resolved titles: 803; claimed by a series in the file: 638; unclaimed: 165 (found on a TVB channel but not in the file: 14; không có trên YouTube TVB: 151)
 - FOUND-NOT-IN-FILE: Tây Du Ký (tmdb 13922): PLVY6WCT1_gMXa0jXzHcssqiv5MZIvkaRj [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Mất Dấu (tmdb 75117): PLVY6WCT1_gMUbwsEhfsmiuVdxg2Qw89Vp [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXZmonx2b_oO5IhdBOLy17_ [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Anh Hùng Xạ Điêu (tmdb 104): PLVY6WCT1_gMVib5J38erOZfHCcJ4JLWF_ [clips/tvbtuyentapdacsac]
@@ -163,6 +163,6 @@ Resolved titles: 803; claimed by a series in the file: 639; unclaimed: 164 (foun
 - FOUND-NOT-IN-FILE: Thiên Tử Đồ Long (tmdb 109197): PLVY6WCT1_gMVS4nUl0B34SONnbweoT-cg [clips/tvbtuyentapdacsac], PLVY6WCT1_gMXNXz_yhGTUrxP5VO2UCm7- [clips/tvbtuyentapdacsac]
 - FOUND-NOT-IN-FILE: Đội Chống Tệ Nạn (tmdb 87621): PLVY6WCT1_gMUNE64eu4FSaz9hxXkLKeVV [clips/tvbtuyentapdacsac]
 
-## Warnings: 4 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
+## Warnings: 43 partial fetches (fetched notably fewer episodes than the catalogue lists — usually videos deleted/private on YouTube's side); details in tvb-coverage.json
 
-Loose-video probe: no probe results available for this run.
+Loose-video probe: 2026-12-11T11:13:20Z (per-channel findings in tvb-coverage.json)

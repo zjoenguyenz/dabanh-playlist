@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-11T07:01:56Z",
+ "generatedAt": "2026-12-11T11:17:58Z",
  "forFile": "tvb-yt.json",
- "fileGeneratedAt": "2026-12-11T07:01:55Z",
- "seriesInFile": 1113,
+ "fileGeneratedAt": "2026-12-11T11:17:57Z",
+ "seriesInFile": 1112,
  "seriesInPreviousFile": 1113,
  "guard": {
   "tripped": false,
@@ -10,9 +10,9 @@
  },
  "channels": {
   "TVB_Vietnam": {
-   "playlistsOnYouTube": 1375,
+   "playlistsOnYouTube": 1373,
    "byKind": {
-    "series": 1374,
+    "series": 1372,
     "live": 1
    },
    "included": 1032,
@@ -1178,14 +1178,6 @@
      "detail": "kept copy PLirxsEkduv0P2NwQNKxGROnL5NfinzcaS wins inside the member array by tier order (gold > vip > members > free): gold over vip"
     },
     {
-     "pid": "PLirxsEkduv0NTeaoq8ncNfFKoCY3QHaM0",
-     "title": "Tình Nghịch Tam Thế Duyên",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0P8NjdSDN9aUBEOi0zQaOEX wins inside the member array by tier order (gold > vip > members > free): gold over free"
-    },
-    {
      "pid": "PLirxsEkduv0M4_ZqaNkomiIPRpYuGIZ6_",
      "title": "Người Cha Phú Quý",
      "kind": "series",
@@ -1432,14 +1424,6 @@
      "tier": "free",
      "reason": "dedupe",
      "detail": "kept copy PLirxsEkduv0O6a_Hn6A8JQEprVb8e6eaJ wins inside the member array by tier order (gold > vip > members > free): gold over free"
-    },
-    {
-     "pid": "PLirxsEkduv0Nyezt8yYt7vEzfbnaqqK9q",
-     "title": "Truyền Thuyết Người Và Rồng",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0NCncNu-SSSO51AxGx8QGY8 wins inside the member array by tier order (gold > vip > members > free): gold over free"
     },
     {
      "pid": "PLirxsEkduv0PQ65F-UsptGgQXSpAOG8cf",
@@ -2808,11 +2792,11 @@
    "goneFromTab": []
   },
   "tvb_kenhkinhdien": {
-   "playlistsOnYouTube": 160,
+   "playlistsOnYouTube": 158,
    "byKind": {
-    "series": 160
+    "series": 158
    },
-   "included": 19,
+   "included": 18,
    "excluded": [
     {
      "pid": "PLJZBImOXrknw",
@@ -3759,14 +3743,6 @@
      "detail": "kept copy PLirxsEkduv0NpibDTEfih6AA3nJMIIUgh is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
     },
     {
-     "pid": "PLlKb8qJcRPIaSW-1_jganqElSYRdCLFEC",
-     "title": "Thục Sơn Kỳ Hiệp",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0P7WVRMdgNS25JYl7Md850d is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-    },
-    {
      "pid": "PLlKb8qJcRPIbbAhfF1-bDpifX9TwKcdDh",
      "title": "Đội Quân Chống Buôn Lậu",
      "kind": "series",
@@ -3943,7 +3919,12 @@
      "detail": "kept copy PLirxsEkduv0NJKLHBgurk4S3XopcEtF9u is from the member channel array (TVB_Vietnam/members); the same title+year from another channel is a duplicate"
     }
    ],
-   "goneFromTab": []
+   "goneFromTab": [
+    {
+     "pid": "PLlKb8qJcRPIaVCyaxY--VZaxKI-tJnMLB",
+     "title": "Miêu Thúy Hoa"
+    }
+   ]
   },
   "tvbtuyentapdacsac": {
    "playlistsOnYouTube": 339,
@@ -6405,9 +6386,9 @@
    "goneFromTab": []
   },
   "tvbduyentinh": {
-   "playlistsOnYouTube": 97,
+   "playlistsOnYouTube": 95,
    "byKind": {
-    "series": 96,
+    "series": 94,
     "live": 1
    },
    "included": 3,
@@ -7109,22 +7090,6 @@
      "detail": "kept copy PLirxsEkduv0OegZJh41_nC8lYHQwDr_za is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
     },
     {
-     "pid": "PLrc2zkv68n0VuHC9QZlCTJOlI9TvrRy3S",
-     "title": "Ông Xã Vạn Tuế",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0MLXjoEJo9PhFgCv1yjSNBd is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-    },
-    {
-     "pid": "PLrc2zkv68n0UCYN9vGSPnQTxTn4B95cQe",
-     "title": "Hôn Nhân Tiền Định",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0OGfUFd0DUE56lwKkGQsX-Y is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-    },
-    {
      "pid": "PLrc2zkv68n0U8vXTrz8SdOdjBQq9jlYDK",
      "title": "Bà Nhà Tôi",
      "kind": "series",
@@ -7177,9 +7142,9 @@
    "goneFromTab": []
   },
   "tvblivecung": {
-   "playlistsOnYouTube": 164,
+   "playlistsOnYouTube": 162,
    "byKind": {
-    "series": 143,
+    "series": 141,
     "live": 21
    },
    "included": 9,
@@ -8073,14 +8038,6 @@
      "detail": "kept copy PLirxsEkduv0P_GCsJn7yOSbS2DLWkyhUa is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
     },
     {
-     "pid": "PLY8Q60gUKhv8UYAAhCU3S3GVIpI91Nj7f",
-     "title": "Nam Thần Xuyên Thời Gian",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0MyoCGGUD4BMW1njXUnbjcP is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-    },
-    {
      "pid": "PLY8Q60gUKhv9rGF2Lr0QzG1RmjHuG-r9y",
      "title": "Cảnh Sát Mới Ra Trường",
      "kind": "series",
@@ -8191,14 +8148,6 @@
      "tier": "free",
      "reason": "dedupe",
      "detail": "kept copy PLirxsEkduv0NSbuLVVyxYLHEClntKqyam is from the member channel array (TVB_Vietnam/members); the same title+year from another channel is a duplicate"
-    },
-    {
-     "pid": "PLY8Q60gUKhv-Jqb32LMGJ-J2bbOa-pO6I",
-     "title": "Đội Điều Tra Linh Tinh",
-     "kind": "series",
-     "tier": "free",
-     "reason": "dedupe",
-     "detail": "kept copy PLirxsEkduv0OQijcuimED9lSJhS43D71Y is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
     },
     {
      "pid": "PLY8Q60gUKhv_RcWNrS_TgBj4JaxspeoZv",
@@ -8441,7 +8390,15 @@
   }
  ],
  "newAdditions": [],
- "removedFromFile": [],
+ "removedFromFile": [
+  {
+   "pid": "PLlKb8qJcRPIaVCyaxY--VZaxKI-tJnMLB",
+   "title": "Miêu Thúy Hoa",
+   "channel": "tvb_kenhkinhdien",
+   "tier": "free",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  }
+ ],
  "dedupe": {
   "removed": [
    {
@@ -8581,7 +8538,7 @@
     "title": "Tình Yêu Không Ranh Giới",
     "channel": "tvbduyentinh",
     "tier": "free",
-    "episodes": 16,
+    "episodes": 17,
     "keptPid": "PLV7lKNQfdlJI",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -12501,18 +12458,6 @@
     "reason": "kept copy PLirxsEkduv0MyoCGGUD4BMW1njXUnbjcP wins inside the member array by tier order (gold > vip > members > free): gold over free"
    },
    {
-    "pid": "PLY8Q60gUKhv8UYAAhCU3S3GVIpI91Nj7f",
-    "title": "Nam Thần Xuyên Thời Gian",
-    "channel": "tvblivecung",
-    "tier": "free",
-    "episodes": 32,
-    "keptPid": "PLirxsEkduv0MyoCGGUD4BMW1njXUnbjcP",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 32,
-    "reason": "kept copy PLirxsEkduv0MyoCGGUD4BMW1njXUnbjcP is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-   },
-   {
     "pid": "PLrc2zkv68n0VKSLnpIPdFiYobPFORZvpi",
     "title": "Oan Gia Nan Giải",
     "channel": "tvbduyentinh",
@@ -13741,7 +13686,7 @@
     "title": "Mối Tình Nồng Thắm II",
     "channel": "tvbduyentinh",
     "tier": "free",
-    "episodes": 22,
+    "episodes": 23,
     "keptPid": "PLirxsEkduv0M3AUsp6BF0496V2d4Es4ln",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -13879,18 +13824,6 @@
     "keptTier": "gold",
     "keptEpisodes": 30,
     "reason": "kept copy PLirxsEkduv0PVqiJPZRjnblheRs1MVkT9 is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-   },
-   {
-    "pid": "PLY8Q60gUKhv-Jqb32LMGJ-J2bbOa-pO6I",
-    "title": "Đội Điều Tra Linh Tinh",
-    "channel": "tvblivecung",
-    "tier": "free",
-    "episodes": 20,
-    "keptPid": "PLirxsEkduv0OQijcuimED9lSJhS43D71Y",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 20,
-    "reason": "kept copy PLirxsEkduv0OQijcuimED9lSJhS43D71Y is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
    },
    {
     "pid": "PLY8Q60gUKhv_rMm07HQFj9FxHACMtYp6f",
@@ -14089,7 +14022,7 @@
     "title": "Ngọn Lửa Trắng",
     "channel": "tvblivecung",
     "tier": "free",
-    "episodes": 20,
+    "episodes": 17,
     "keptPid": "PLirxsEkduv0M4AD23t8zOE6msSaH4cMe9",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -14337,18 +14270,6 @@
     "reason": "kept copy PLirxsEkduv0M9_wt1JNXMhwdEAACEF11p is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
    },
    {
-    "pid": "PLrc2zkv68n0VuHC9QZlCTJOlI9TvrRy3S",
-    "title": "Ông Xã Vạn Tuế",
-    "channel": "tvbduyentinh",
-    "tier": "free",
-    "episodes": 21,
-    "keptPid": "PLirxsEkduv0MLXjoEJo9PhFgCv1yjSNBd",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 20,
-    "reason": "kept copy PLirxsEkduv0MLXjoEJo9PhFgCv1yjSNBd is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-   },
-   {
     "pid": "PLOPPnCWbYb3w",
     "title": "Nam Đế Bắc Cái",
     "channel": "tvblivecung",
@@ -14371,18 +14292,6 @@
     "keptTier": "gold",
     "keptEpisodes": 30,
     "reason": "kept copy PLirxsEkduv0OGfUFd0DUE56lwKkGQsX-Y wins inside the member array by tier order (gold > vip > members > free): gold over free"
-   },
-   {
-    "pid": "PLrc2zkv68n0UCYN9vGSPnQTxTn4B95cQe",
-    "title": "Hôn Nhân Tiền Định",
-    "channel": "tvbduyentinh",
-    "tier": "free",
-    "episodes": 30,
-    "keptPid": "PLirxsEkduv0OGfUFd0DUE56lwKkGQsX-Y",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 30,
-    "reason": "kept copy PLirxsEkduv0OGfUFd0DUE56lwKkGQsX-Y is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
    },
    {
     "pid": "PLlKb8qJcRPIY5EdIrI65oj457HfXMtOUa",
@@ -14709,18 +14618,6 @@
     "reason": "kept copy PLirxsEkduv0M9rro_ym3BZVg7vGD6gfFE wins inside the member array by tier order (gold > vip > members > free): gold over free"
    },
    {
-    "pid": "PLirxsEkduv0Nyezt8yYt7vEzfbnaqqK9q",
-    "title": "Truyền Thuyết Người Và Rồng",
-    "channel": "TVB_Vietnam",
-    "tier": "free",
-    "episodes": 20,
-    "keptPid": "PLirxsEkduv0NCncNu-SSSO51AxGx8QGY8",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 20,
-    "reason": "kept copy PLirxsEkduv0NCncNu-SSSO51AxGx8QGY8 wins inside the member array by tier order (gold > vip > members > free): gold over free"
-   },
-   {
     "pid": "PLirxsEkduv0OyiXs8aZ7QKd7eEECRrszJ",
     "title": "Ván Bài Định Mệnh",
     "channel": "TVB_Vietnam",
@@ -14839,18 +14736,6 @@
     "keptTier": "gold",
     "keptEpisodes": 20,
     "reason": "kept copy PLirxsEkduv0NHJPJ8cKDWcXRiktiuttdS is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
-   },
-   {
-    "pid": "PLlKb8qJcRPIaSW-1_jganqElSYRdCLFEC",
-    "title": "Thục Sơn Kỳ Hiệp",
-    "channel": "tvb_kenhkinhdien",
-    "tier": "free",
-    "episodes": 20,
-    "keptPid": "PLirxsEkduv0P7WVRMdgNS25JYl7Md850d",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 20,
-    "reason": "kept copy PLirxsEkduv0P7WVRMdgNS25JYl7Md850d is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
    },
    {
     "pid": "PLlKb8qJcRPIZt6xEI1BsGTI-Fkgti2MHf",
@@ -16029,18 +15914,6 @@
     "reason": "kept copy PLirxsEkduv0N3_k8DhOi-eRLlTr5wc3ut is from the member channel array (TVB_Vietnam/gold); the same title+year from another channel is a duplicate"
    },
    {
-    "pid": "PLirxsEkduv0NTeaoq8ncNfFKoCY3QHaM0",
-    "title": "Tình Nghịch Tam Thế Duyên",
-    "channel": "TVB_Vietnam",
-    "tier": "free",
-    "episodes": 31,
-    "keptPid": "PLirxsEkduv0P8NjdSDN9aUBEOi0zQaOEX",
-    "keptChannel": "TVB_Vietnam",
-    "keptTier": "gold",
-    "keptEpisodes": 31,
-    "reason": "kept copy PLirxsEkduv0P8NjdSDN9aUBEOi0zQaOEX wins inside the member array by tier order (gold > vip > members > free): gold over free"
-   },
-   {
     "pid": "PLrc2zkv68n0XmBKAvJ76k6gb02Lq14Whq",
     "title": "Xin Chào Thầy",
     "channel": "tvbduyentinh",
@@ -16177,7 +16050,7 @@
     "title": "Tiêu Thập Nhất Lang",
     "channel": "TVB_Vietnam",
     "tier": "free",
-    "episodes": 6,
+    "episodes": 7,
     "keptPid": "PLirxsEkduv0OoN3C4suwC6gyJvbJRSzkA",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -17665,7 +17538,7 @@
     "title": "Thái Bình Thiên Quốc 4K",
     "channel": "tvb_kenhkinhdien",
     "tier": "free",
-    "episodes": 40,
+    "episodes": 45,
     "keptPid": "PLa3j-Y5Ask34",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "free",
@@ -17773,7 +17646,7 @@
     "title": "Thượng Hải Ngày Xưa",
     "channel": "tvblivecung",
     "tier": "free",
-    "episodes": 16,
+    "episodes": 20,
     "keptPid": "PLirxsEkduv0O1pxMFy034C6YuseCl598T",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "free",
@@ -17921,7 +17794,7 @@
  ],
  "crossCheck": {
   "resolvedTitles": 803,
-  "claimedTitles": 639,
+  "claimedTitles": 638,
   "unclaimed": [
    {
     "tmdbId": 15844,
@@ -18357,6 +18230,13 @@
     "tmdbId": 15892,
     "titleVi": "Hồng Ân Thái Cực Quyền",
     "titleEn": "The Master of Tai Chi",
+    "foundOnChannels": [],
+    "verdict": "không có trên YouTube TVB"
+   },
+   {
+    "tmdbId": 86615,
+    "titleVi": "Miêu Thúy Hoa",
+    "titleEn": "Lady Flower Fist",
     "foundOnChannels": [],
     "verdict": "không có trên YouTube TVB"
    },
@@ -19226,6 +19106,222 @@
  "warnings": {
   "suspiciousPartialFetches": [
    {
+    "pid": "PLirxsEkduv0PO-SLlBjafR1Ql9WRLMwtJ",
+    "tier": "members",
+    "channel": "TVB_Vietnam",
+    "title": "[Thành Viên Bạc] Bao La Vùng Trời",
+    "episodeCount": 40,
+    "fetched": 35
+   },
+   {
+    "pid": "PLb5rx0NzV9AA",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Thử Thách Nghiệt Ngã (phần 1)",
+    "episodeCount": 51,
+    "fetched": 6
+   },
+   {
+    "pid": "PLDck9IWiPRso",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Tiêu Thập Nhất Lang",
+    "episodeCount": 20,
+    "fetched": 7
+   },
+   {
+    "pid": "PLirxsEkduv0OYZP7X4vDbs5IS63m50ooi",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Giới thiệu",
+    "episodeCount": 6,
+    "fetched": 5
+   },
+   {
+    "pid": "PLirxsEkduv0PD877paa2Ui_9cWYXMvh5e",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đô Thị Kinh Hoàng",
+    "episodeCount": 8,
+    "fetched": 4
+   },
+   {
+    "pid": "PLirxsEkduv0PvcGv3r2lyuWHTrlklK3nE",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đường Vào Vô Tận",
+    "episodeCount": 20,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0NBE3aWfnFdVlmaDWw321IE",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Cut Bằng Chứng Thép VI",
+    "episodeCount": 13,
+    "fetched": 10
+   },
+   {
+    "pid": "PLirxsEkduv0My4b1L5rNvAwU1Zg2ffrHL",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Tình Duyên Gõ Cửa",
+    "episodeCount": 21,
+    "fetched": 18
+   },
+   {
+    "pid": "PLirxsEkduv0MB8Cw0bQmr1okJQqM2Ecz0",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Nhật Ký Nghề Bay",
+    "episodeCount": 2,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0OGCsa9LD6ExUcF05jF8aUb",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Xa Thi Mạn - Nữ hoàng tái xuất",
+    "episodeCount": 204,
+    "fetched": 81
+   },
+   {
+    "pid": "PLirxsEkduv0O4YMGD9CytFoHrl-AuBR7i",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Hồng Hy Quan",
+    "episodeCount": 30,
+    "fetched": 24
+   },
+   {
+    "pid": "PLirxsEkduv0Nz31sHbolAt8_NMhgB_Xp8",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Tổng hợp] Người Đẹp Vào Bếp",
+    "episodeCount": 6,
+    "fetched": 4
+   },
+   {
+    "pid": "PLirxsEkduv0OvmcvkhaMzQ_vhev0GhzKJ",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "PHIM LẺ CUỐI TUẦN",
+    "episodeCount": 58,
+    "fetched": 7
+   },
+   {
+    "pid": "PLirxsEkduv0PhnZz5Rddnxg0Vt5pVsSP7",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Cánh Cửa Bí Mật",
+    "episodeCount": 3,
+    "fetched": 2
+   },
+   {
+    "pid": "PLirxsEkduv0MeVEnxaf_tsr4NR1A9HZdp",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Cổ Trang TVB] Trạng Sư Tống Thế Kiệt",
+    "episodeCount": 29,
+    "fetched": 24
+   },
+   {
+    "pid": "PLirxsEkduv0MmtF6fhthvUfFlUkiiFdXF",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Cổ Trang TVB] Rượu Đắng Tình Nồng",
+    "episodeCount": 25,
+    "fetched": 10
+   },
+   {
+    "pid": "PLirxsEkduv0NtsKTbUxg7MH_3MqjvnTkL",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Short",
+    "episodeCount": 14,
+    "fetched": 5
+   },
+   {
+    "pid": "PLirxsEkduv0N1xSWsLoNUfxdHjMuDUNhg",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Tòa Án Lương Tâm (Đặc sắc)",
+    "episodeCount": 59,
+    "fetched": 15
+   },
+   {
+    "pid": "PLirxsEkduv0Ncah8HFbuMA2kQsSvPTnNM",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Truy Tìm Nàng Giọng Cao",
+    "episodeCount": 11,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0MItlRWrerUzKT0-a59hfTs",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "LIVESTREAM",
+    "episodeCount": 66,
+    "fetched": 58
+   },
+   {
+    "pid": "PLirxsEkduv0P5CO7ggLHD7URt5zU0511p",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đoạn phim đặc sắc",
+    "episodeCount": 97,
+    "fetched": 17
+   },
+   {
+    "pid": "PLf9R6EtlG0c4",
+    "tier": "free",
+    "channel": "tvbsitcomvietnam",
+    "title": "Mái Ấm Gia Đình Phần 2",
+    "episodeCount": 96,
+    "fetched": 58
+   },
+   {
+    "pid": "PLFonfYD05-8c",
+    "tier": "free",
+    "channel": "tvb_kenhkinhdien",
+    "title": "Anh Hùng Phật Sơn 4K",
+    "episodeCount": 19,
+    "fetched": 16
+   },
+   {
+    "pid": "PLH1uYxffcd1Y",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Trái Bí Lớn",
+    "episodeCount": 20,
+    "fetched": 4
+   },
+   {
+    "pid": "PLVY6WCT1_gMVmNIiweCE1SIp90c55Utdo",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Vietsub] TVB Show",
+    "episodeCount": 4,
+    "fetched": 3
+   },
+   {
+    "pid": "PLVY6WCT1_gMVeJjAT_WpV5XpHxspINdWw",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Vietsub] TVB Awards 2025",
+    "episodeCount": 5,
+    "fetched": 4
+   },
+   {
+    "pid": "PLVY6WCT1_gMUbSLNcbEhJohorMphS4Vso",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Phim Đài Loan] Đường Về Nhà",
+    "episodeCount": 34,
+    "fetched": 29
+   },
+   {
     "pid": "PLVY6WCT1_gMUqJh_hNp2tkQTf_Px0HtUM",
     "tier": "free",
     "channel": "tvbtuyentapdacsac",
@@ -19234,12 +19330,84 @@
     "fetched": 40
    },
    {
+    "pid": "PLVY6WCT1_gMVpYu8vT88eg68PNx6WVls2",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Mái Ấm Gia Đình",
+    "episodeCount": 9,
+    "fetched": 7
+   },
+   {
+    "pid": "PLVY6WCT1_gMU-puqVvO7SAjxUICFoyo2F",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Loan Đao Phục Hận (Short)",
+    "episodeCount": 5,
+    "fetched": 3
+   },
+   {
+    "pid": "PLVY6WCT1_gMUG-Ed79IQHuU9qbUgiC06E",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Mái Ấm Gia Đình phần 4",
+    "episodeCount": 1914,
+    "fetched": 1358
+   },
+   {
+    "pid": "PLVY6WCT1_gMVeO00hkXdptc9ycFtkxaWZ",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "GIẢI CỨU KHẨN CẤP",
+    "episodeCount": 5,
+    "fetched": 4
+   },
+   {
+    "pid": "PLRpNcfK_fX7Y",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Một Đời Hào Hoa",
+    "episodeCount": 20,
+    "fetched": 3
+   },
+   {
+    "pid": "PLKOOaCmB7pZw",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Tình Yêu Không Ranh Giới",
+    "episodeCount": 30,
+    "fetched": 17
+   },
+   {
+    "pid": "PLM6o0aTbulEE",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Mối Tình Nồng Thắm II",
+    "episodeCount": 32,
+    "fetched": 23
+   },
+   {
+    "pid": "PLSGhKSrtMCyA",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Phong Cách Đàn Ông",
+    "episodeCount": 20,
+    "fetched": 7
+   },
+   {
     "pid": "PLrc2zkv68n0UFqAb6IhVB7SCaSA_2kqLP",
     "tier": "free",
     "channel": "tvbduyentinh",
     "title": "Bà Nhà Tôi II (Just Love II)",
     "episodeCount": 36,
     "fetched": 28
+   },
+   {
+    "pid": "PLrc2zkv68n0VTHUfHzP6Q6Fn6xI7lnv1r",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Kim Thạch Lương Duyên",
+    "episodeCount": 33,
+    "fetched": 20
    },
    {
     "pid": "PL__iePJoW80IYnWTz-JayFcEoNRqenY-Z",
@@ -19256,8 +19424,3176 @@
     "title": "TVB Movie",
     "episodeCount": 257,
     "fetched": 172
+   },
+   {
+    "pid": "PL__iePJoW80IWsPvYBdsl4ASsqO_HjWCk",
+    "tier": "free",
+    "channel": "rapphimso9",
+    "title": "Phim Cuối Tuần",
+    "episodeCount": 173,
+    "fetched": 66
+   },
+   {
+    "pid": "PLH4k7SZY-0-w",
+    "tier": "free",
+    "channel": "tvblivecung",
+    "title": "Ngọn Lửa Trắng",
+    "episodeCount": 23,
+    "fetched": 17
+   },
+   {
+    "pid": "PLLuU-WRkwqeo",
+    "tier": "free",
+    "channel": "tvblivecung",
+    "title": "Nữ Thần Thám",
+    "episodeCount": 27,
+    "fetched": 23
    }
   ]
  },
- "looseVideos": null
+ "looseVideos": {
+  "generatedAt": "2026-12-11T11:13:20Z",
+  "channels": {
+   "TVB_Vietnam": {
+    "videosScanned": 510,
+    "pages": 41,
+    "truncated": true,
+    "looseSeries": []
+   },
+   "tvbsitcomvietnam": {
+    "videosScanned": 1230,
+    "pages": 41,
+    "truncated": true,
+    "looseSeries": [
+     {
+      "baseTitle": "Cổ Thiên Lạc | Phim TVB Lồng Tiếng Hạnh Phúc Đâu Tự Có",
+      "episodesFound": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40
+      ],
+      "episodeCount": 39,
+      "videos": 39,
+      "examples": [
+       "Cổ Thiên Lạc | Phim TVB Lồng Tiếng Hạnh Phúc Đâu Tự Có 40 | Tuyên Huyên, Lâm Vỹ | 1994",
+       "Cổ Thiên Lạc | Phim TVB Lồng Tiếng Hạnh Phúc Đâu Tự Có 39 | Tuyên Huyên, Lâm Vỹ | 1994",
+       "Cổ Thiên Lạc | Phim TVB Lồng Tiếng Hạnh Phúc Đâu Tự Có 38 | Tuyên Huyên, Lâm Vỹ | 1994"
+      ]
+     },
+     {
+      "baseTitle": "Lồng Tiếng Lời Hứa Vội Vàng (Til Love Do Us Lie)",
+      "episodesFound": [
+       2,
+       3,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63,
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72,
+       73,
+       74,
+       75,
+       76,
+       77,
+       78,
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87,
+       88,
+       89,
+       90,
+       91,
+       92,
+       93,
+       94,
+       95,
+       96,
+       97,
+       98,
+       99,
+       100,
+       101,
+       102,
+       103,
+       104,
+       105,
+       106,
+       107,
+       109,
+       110,
+       111,
+       112,
+       113,
+       114,
+       115,
+       116,
+       117,
+       118,
+       119,
+       120,
+       121,
+       122,
+       123,
+       124,
+       125,
+       126,
+       127,
+       128,
+       129,
+       130,
+       131,
+       132,
+       133,
+       134,
+       135,
+       136,
+       137,
+       138,
+       139
+      ],
+      "episodeCount": 135,
+      "videos": 137,
+      "examples": [
+       "Phim TVB Lồng Tiếng Lời Hứa Vội Vàng (Til Love Do Us Lie) 139 | Viên Vĩ Hào, Lâm Hạ Vy | 2011",
+       "Phim TVB Lồng Tiếng Lời Hứa Vội Vàng (Til Love Do Us Lie) 138 | Viên Vĩ Hào, Lâm Hạ Vy | 2011",
+       "Phim TVB Lồng Tiếng Lời Hứa Vội Vàng (Til Love Do Us Lie) 137 | Viên Vĩ Hào, Lâm Hạ Vy | 2011"
+      ]
+     },
+     {
+      "baseTitle": "Mái Ấm Gia Đình (Come Home Love) phần 1",
+      "episodesFound": [
+       525,
+       526,
+       527,
+       528,
+       529,
+       530,
+       531,
+       532,
+       533,
+       534,
+       535,
+       536,
+       537,
+       538,
+       539,
+       540,
+       541,
+       542,
+       543,
+       544,
+       545,
+       546,
+       547,
+       548,
+       549,
+       550,
+       551,
+       552,
+       553,
+       554,
+       555,
+       556,
+       557,
+       558,
+       559,
+       560,
+       561,
+       562,
+       563,
+       564,
+       565,
+       566,
+       567,
+       568,
+       569,
+       570,
+       571,
+       572,
+       573,
+       574,
+       575,
+       576,
+       577,
+       578,
+       579,
+       580,
+       581,
+       582,
+       583,
+       584,
+       585,
+       586,
+       587,
+       588,
+       589,
+       590,
+       591,
+       592,
+       593,
+       594,
+       595,
+       596,
+       597,
+       598,
+       599,
+       600,
+       601,
+       602,
+       603,
+       604,
+       605,
+       606,
+       607,
+       608,
+       609,
+       610,
+       611,
+       612,
+       613,
+       614,
+       615,
+       616,
+       617,
+       618,
+       619,
+       620,
+       621,
+       622,
+       623,
+       624,
+       625,
+       626,
+       627,
+       628,
+       629,
+       630,
+       631,
+       632,
+       633,
+       634,
+       635,
+       636,
+       637,
+       638,
+       639,
+       640,
+       641,
+       642,
+       643,
+       644,
+       645,
+       646,
+       647,
+       648,
+       649,
+       650,
+       651,
+       652,
+       653,
+       654,
+       655,
+       656,
+       657,
+       658,
+       659,
+       660,
+       661,
+       662,
+       663,
+       664,
+       665,
+       666,
+       667,
+       668,
+       669,
+       670,
+       671,
+       672,
+       673,
+       674,
+       675,
+       676,
+       677,
+       678,
+       679,
+       680,
+       681,
+       682,
+       683,
+       684,
+       685,
+       686,
+       687,
+       688,
+       689,
+       690,
+       691,
+       692,
+       693,
+       694,
+       695,
+       696,
+       697,
+       698,
+       699,
+       700,
+       701,
+       702,
+       703,
+       704,
+       705,
+       706,
+       707,
+       708,
+       709,
+       710,
+       711,
+       712,
+       713,
+       714,
+       715,
+       716,
+       717,
+       718,
+       719,
+       720,
+       721,
+       722,
+       723,
+       724,
+       725,
+       726,
+       727,
+       728,
+       729,
+       730,
+       731,
+       732,
+       733,
+       734,
+       735,
+       736,
+       737,
+       738,
+       739,
+       740,
+       741,
+       742,
+       743,
+       744,
+       745,
+       746,
+       747,
+       748,
+       749,
+       750,
+       751,
+       752,
+       753,
+       754,
+       755,
+       756,
+       757,
+       758,
+       759,
+       760,
+       761,
+       762,
+       763,
+       764,
+       765,
+       766,
+       767,
+       768,
+       769,
+       770,
+       771,
+       772,
+       773,
+       774,
+       775,
+       776,
+       777,
+       778,
+       779,
+       780,
+       781,
+       782,
+       783,
+       784,
+       785,
+       786,
+       787,
+       788,
+       789,
+       790,
+       791,
+       792,
+       793,
+       794,
+       795,
+       797,
+       798,
+       799,
+       800,
+       801,
+       802,
+       803,
+       804
+      ],
+      "episodeCount": 279,
+      "videos": 279,
+      "examples": [
+       "Mái Ấm Gia Đình (Come Home Love) phần 1 | tập 804/804 | Lưu Đan, Lê Nặc Ý, Từ Vinh | TVB",
+       "Mái Ấm Gia Đình (Come Home Love) phần 1 | tập 803/804 | Lưu Đan, Lê Nặc Ý, Từ Vinh | TVB",
+       "Mái Ấm Gia Đình (Come Home Love) phần 1 | tập 802/804 | Lưu Đan, Lê Nặc Ý, Từ Vinh | TVB"
+      ]
+     },
+     {
+      "baseTitle": "Mái Ấm Gia Đình phần 2 (Come Home Love 2)",
+      "episodesFound": [
+       805,
+       806,
+       807,
+       808,
+       809,
+       810,
+       811,
+       812,
+       813,
+       814,
+       815,
+       816,
+       817,
+       818,
+       819,
+       820,
+       821,
+       822,
+       823,
+       824,
+       825,
+       826,
+       827,
+       828,
+       829,
+       830,
+       831,
+       832,
+       833,
+       834,
+       835,
+       836,
+       837,
+       838,
+       839,
+       840,
+       841,
+       842,
+       843,
+       844,
+       845,
+       846,
+       847,
+       848,
+       849,
+       850,
+       851,
+       852,
+       853,
+       854,
+       855,
+       856,
+       857,
+       858,
+       859,
+       860,
+       861,
+       862,
+       863,
+       864,
+       865,
+       866,
+       867,
+       868,
+       869,
+       870,
+       871,
+       872,
+       873,
+       874,
+       875,
+       876,
+       877,
+       878,
+       879,
+       880,
+       881,
+       882,
+       883,
+       884,
+       885,
+       886,
+       887,
+       888,
+       889,
+       890,
+       891,
+       892,
+       893,
+       894,
+       895,
+       896,
+       897,
+       898,
+       899,
+       900,
+       901,
+       902,
+       903,
+       904,
+       905,
+       906,
+       907,
+       908,
+       909,
+       910,
+       911,
+       912,
+       913,
+       914,
+       915,
+       916,
+       917,
+       918,
+       919,
+       920
+      ],
+      "episodeCount": 116,
+      "videos": 58,
+      "examples": [
+       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 919+920 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
+       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 917+918 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
+       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 915+916 | Trương Kế Thông | Huỳnh Thúy Như | TVB"
+      ]
+     },
+     {
+      "baseTitle": "Nghĩa Nặng Tình Thâm",
+      "episodesFound": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49,
+       50,
+       51,
+       52,
+       53,
+       54,
+       55,
+       56,
+       57,
+       58,
+       59,
+       60,
+       61,
+       62,
+       63,
+       64,
+       65,
+       66,
+       67,
+       68,
+       69,
+       70,
+       71,
+       72,
+       73,
+       74,
+       75,
+       76,
+       77,
+       78,
+       79,
+       80,
+       81,
+       82,
+       83,
+       84,
+       85,
+       86,
+       87,
+       88,
+       89,
+       90,
+       91,
+       92,
+       93,
+       94,
+       95,
+       96,
+       97,
+       98,
+       99,
+       100,
+       101,
+       102,
+       103,
+       104,
+       105,
+       106,
+       107,
+       108,
+       109,
+       110,
+       111,
+       112,
+       113,
+       114,
+       115,
+       116,
+       117,
+       118,
+       119,
+       120,
+       121,
+       122,
+       123,
+       124,
+       125,
+       126,
+       127,
+       128,
+       129,
+       130,
+       131,
+       132,
+       133,
+       134,
+       135,
+       136,
+       137,
+       138,
+       139,
+       140,
+       141,
+       142,
+       143,
+       144,
+       145,
+       146,
+       147,
+       148,
+       149,
+       150,
+       151,
+       152,
+       153,
+       154,
+       155,
+       156,
+       157,
+       158,
+       159,
+       160,
+       161,
+       162,
+       163,
+       164,
+       165,
+       166,
+       167,
+       168,
+       169,
+       170,
+       171,
+       172,
+       173,
+       174,
+       175,
+       176,
+       177,
+       178,
+       179,
+       180,
+       181,
+       182,
+       183,
+       184,
+       185,
+       186,
+       187,
+       188,
+       189,
+       190,
+       191,
+       192,
+       193,
+       194,
+       195,
+       196,
+       197,
+       198,
+       199,
+       200,
+       201,
+       202,
+       203,
+       204,
+       205,
+       206,
+       207,
+       208,
+       209,
+       210,
+       211,
+       212,
+       213,
+       214,
+       215,
+       216,
+       217,
+       218,
+       219,
+       220,
+       221,
+       222,
+       223,
+       224,
+       225,
+       226,
+       227,
+       228,
+       229,
+       230,
+       231,
+       232,
+       233,
+       234,
+       235,
+       236,
+       237,
+       238,
+       239,
+       240,
+       241,
+       242,
+       243,
+       244,
+       245,
+       246,
+       247,
+       248,
+       249,
+       250,
+       251,
+       252,
+       253,
+       254,
+       255,
+       256,
+       257,
+       258,
+       259,
+       260,
+       261,
+       262,
+       263,
+       264,
+       265,
+       266,
+       267,
+       268,
+       269,
+       270,
+       271,
+       272,
+       273,
+       274,
+       275,
+       276,
+       277,
+       278,
+       279,
+       280,
+       281,
+       282,
+       283,
+       284,
+       285,
+       286,
+       287,
+       288,
+       289,
+       290,
+       291,
+       292,
+       293,
+       294,
+       295,
+       296,
+       297,
+       298,
+       299,
+       300,
+       301,
+       302,
+       303,
+       304,
+       305,
+       306,
+       307,
+       308,
+       309,
+       310,
+       311,
+       312,
+       313,
+       314,
+       315,
+       316,
+       317,
+       318,
+       319,
+       320
+      ],
+      "episodeCount": 319,
+      "videos": 319,
+      "examples": [
+       "Phim TVB Nghĩa Nặng Tình Thâm 320 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
+       "Phim TVB Nghĩa Nặng Tình Thâm 319 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
+       "Phim TVB Nghĩa Nặng Tình Thâm 318 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy"
+      ]
+     },
+     {
+      "baseTitle": "Tình Đồng Nghiệp ( Off Pedder )",
+      "episodesFound": [
+       107,
+       108,
+       109,
+       110,
+       111,
+       112,
+       113,
+       114,
+       115,
+       116,
+       117,
+       118,
+       119,
+       120,
+       121,
+       122,
+       123,
+       124,
+       126,
+       127,
+       128,
+       129,
+       130,
+       131,
+       132,
+       133,
+       134,
+       135,
+       136,
+       137,
+       138,
+       139,
+       140,
+       141,
+       142,
+       143,
+       144,
+       145,
+       146,
+       147,
+       148,
+       149,
+       150,
+       151,
+       152,
+       153,
+       154,
+       155,
+       156,
+       157,
+       158,
+       159,
+       160,
+       161,
+       162,
+       163,
+       164,
+       165,
+       166,
+       167,
+       168,
+       169,
+       170,
+       171,
+       172,
+       173,
+       174,
+       175,
+       176,
+       177,
+       178,
+       179,
+       180,
+       181,
+       182,
+       183,
+       184,
+       185,
+       186,
+       187,
+       188,
+       189,
+       190,
+       191,
+       192,
+       193,
+       194,
+       195,
+       196,
+       197,
+       198,
+       199,
+       200,
+       201,
+       202,
+       203,
+       204,
+       205,
+       206,
+       207,
+       208,
+       209,
+       210,
+       211,
+       212,
+       213,
+       214,
+       215,
+       216,
+       217,
+       218,
+       219,
+       220,
+       221,
+       222,
+       223,
+       224,
+       225,
+       226,
+       227,
+       228,
+       229,
+       230,
+       231,
+       232,
+       233,
+       234,
+       235,
+       236,
+       237,
+       238,
+       239,
+       240,
+       241,
+       242,
+       243,
+       245,
+       246,
+       247,
+       248,
+       249,
+       250,
+       251,
+       252,
+       253,
+       254,
+       255,
+       256,
+       257,
+       258,
+       259,
+       260,
+       261,
+       262,
+       263,
+       264,
+       265,
+       266,
+       267,
+       268,
+       269,
+       270,
+       271,
+       272,
+       273,
+       274,
+       275,
+       276,
+       277,
+       278,
+       279,
+       280,
+       281,
+       282,
+       283,
+       284,
+       285,
+       286,
+       287,
+       288,
+       289,
+       290,
+       291,
+       292,
+       293,
+       294,
+       295,
+       296,
+       297,
+       298,
+       299,
+       300,
+       301,
+       302,
+       303,
+       304,
+       305,
+       306,
+       307,
+       308,
+       309,
+       310,
+       311,
+       312,
+       313,
+       314,
+       315,
+       316,
+       317,
+       318,
+       319,
+       320,
+       321,
+       322
+      ],
+      "episodeCount": 214,
+      "videos": 216,
+      "examples": [
+       "Tình Đồng Nghiệp ( Off Pedder ) 322 | Lê Diệu Tường, Mao Thuần Quân, Âu Cẩm | TVB 2009",
+       "Tình Đồng Nghiệp ( Off Pedder ) 321 | Lê Diệu Tường, Mao Thuần Quân, Âu Cẩm | TVB 2009",
+       "Tình Đồng Nghiệp ( Off Pedder ) 320 | Lê Diệu Tường, Mao Thuần Quân, Âu Cẩm | TVB 2009"
+      ]
+     },
+     {
+      "baseTitle": "Văn Phòng Bác Sĩ",
+      "episodesFound": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       34,
+       35,
+       36,
+       37,
+       38,
+       39
+      ],
+      "episodeCount": 38,
+      "videos": 38,
+      "examples": [
+       "Phim TVB Văn Phòng Bác Sĩ 39 | Tần Bái | Mễ Tuyết | Quách Tấn An| Liêu Bích Nhi | Hứa Thiệu Hùng",
+       "Phim TVB Văn Phòng Bác Sĩ 38 | Tần Bái | Mễ Tuyết | Quách Tấn An| Liêu Bích Nhi | Hứa Thiệu Hùng",
+       "Phim TVB Văn Phòng Bác Sĩ 37 | Tần Bái | Mễ Tuyết | Quách Tấn An| Liêu Bích Nhi | Hứa Thiệu Hùng"
+      ]
+     }
+    ]
+   },
+   "tvb_kenhkinhdien": {
+    "videosScanned": 1230,
+    "pages": 41,
+    "truncated": true,
+    "looseSeries": [
+     {
+      "baseTitle": "lồng tiếng Thiên Long Kỳ Hiệp",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "episodeCount": 20,
+      "videos": 20,
+      "examples": [
+       "Phim TVB lồng tiếng Thiên Long Kỳ Hiệp tập 20/20 | Lưu Tích Minh, La Gia Lương, Lê Mỹ Nhàn | 1990",
+       "Phim TVB lồng tiếng Thiên Long Kỳ Hiệp tập 19/20 | Lưu Tích Minh, La Gia Lương, Lê Mỹ Nhàn | 1990",
+       "Phim TVB lồng tiếng Thiên Long Kỳ Hiệp tập 18/20 | Lưu Tích Minh, La Gia Lương, Lê Mỹ Nhàn | 1990"
+      ]
+     },
+     {
+      "baseTitle": "Tạ Hiền | Phim TVB lồng tiếng Huỳnh Đại Tiên",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18
+      ],
+      "episodeCount": 18,
+      "videos": 18,
+      "examples": [
+       "Tạ Hiền | Phim TVB lồng tiếng Huỳnh Đại Tiên tập 18/18 | Trịnh Thiếu Thu, Đặng Tụy Văn | 1986",
+       "Tạ Hiền | Phim TVB lồng tiếng Huỳnh Đại Tiên tập 17/18 | Trịnh Thiếu Thu, Đặng Tụy Văn | 1986",
+       "Tạ Hiền | Phim TVB lồng tiếng Huỳnh Đại Tiên tập 16/18 | Trịnh Thiếu Thu, Đặng Tụy Văn | 1986"
+      ]
+     },
+     {
+      "baseTitle": "Tạ Hiền | Phim TVB lồng tiếng Vua Bịp",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      "episodeCount": 25,
+      "videos": 25,
+      "examples": [
+       "Tạ Hiền | Phim TVB lồng tiếng Vua Bịp tập 25/25 | Uông Minh Thuyên, Nhậm Đạt Hoa | 1980",
+       "Tạ Hiền | Phim TVB lồng tiếng Vua Bịp tập 24/25 | Uông Minh Thuyên, Nhậm Đạt Hoa | 1980",
+       "Tạ Hiền | Phim TVB lồng tiếng Vua Bịp tập 23/25 | Uông Minh Thuyên, Nhậm Đạt Hoa | 1980"
+      ]
+     },
+     {
+      "baseTitle": "thuyết minh Đôi Bửu Quỷ Quyệt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "episodeCount": 15,
+      "videos": 15,
+      "examples": [
+       "Phim TVB thuyết minh Đôi Bửu Quỷ Quyệt tập 15/15 | Châu Tinh Trì, Lưu Thanh Vân | 1990",
+       "Phim TVB thuyết minh Đôi Bửu Quỷ Quyệt tập 14/15 | Châu Tinh Trì, Lưu Thanh Vân | 1990",
+       "Phim TVB thuyết minh Đôi Bửu Quỷ Quyệt tập 13/15 | Châu Tinh Trì, Lưu Thanh Vân | 1990"
+      ]
+     }
+    ]
+   },
+   "tvbtuyentapdacsac": {
+    "videosScanned": 1230,
+    "pages": 41,
+    "truncated": true,
+    "looseSeries": [
+     {
+      "baseTitle": "Anh Họ Cố Lên II cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Anh Họ Cố Lên II cắt tập 5_Ngựa non háu đá đụng trúng đại lão",
+       "Anh Họ Cố Lên II cắt tập 4_Đeo kính vào liền hóa phản diện",
+       "Anh Họ Cố Lên II cắt tập 3_Kiếp làm thuê khổ vì ông chủ dở hơi"
+      ]
+     },
+     {
+      "baseTitle": "Anh Hùng Thiếu Lâm cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Anh Hùng Thiếu Lâm cắt tập 7_Sa vào hiểm kế may gặp quý nhân",
+       "Anh Hùng Thiếu Lâm cắt tập 6_Đâu ngờ cầu cứu chính kẻ chủ mưu",
+       "Anh Hùng Thiếu Lâm cắt tập 5_Kẻ bị truy bắt lại lọt vào long nhãn"
+      ]
+     },
+     {
+      "baseTitle": "Bá Chủ Song Quyền cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Bá Chủ Song Quyền cắt tập 5_Chớp mắt xoay chuyển thế cờ",
+       "Bá Chủ Song Quyền cắt tập 4_Dốc mọi thủ đoạn hạ đối thủ",
+       "Bá Chủ Song Quyền cắt tập 3_Dạy gã anh họ một bài học"
+      ]
+     },
+     {
+      "baseTitle": "Bàn Tay Nhân Ái cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Bàn Tay Nhân Ái cắt tập 5_Phép màu cuối cùng cũng gõ cửa",
+       "Bàn Tay Nhân Ái cắt tập 4_Vả mặt cậu ấm gây tai nạn vẫn ngông",
+       "Bàn Tay Nhân Ái cắt tập 3_ Cô gái mắc ung thư chờ mãi phép màu"
+      ]
+     },
+     {
+      "baseTitle": "Bí Mật Của Tình Yêu cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Bí Mật Của Tình Yêu cắt tập 5_Truy tìm bí ẩn đôi mắt âm dương",
+       "Bí Mật Của Tình Yêu cắt tập 4_Tin điều quái gở suýt đoạt mạng con",
+       "Bí Mật Của Tình Yêu cắt tập 3_Kẻ giấu mặt tiếp tay cho tội ác"
+      ]
+     },
+     {
+      "baseTitle": "Bích Huyết Kiếm 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Bích Huyết Kiếm 4K cắt tập 5_Thanh toán ngũ lão ma đầu máu lạnh",
+       "Bích Huyết Kiếm 4K cắt tập 4_Kiếm quang Kim Xà cố nhân như mộng",
+       "Bích Huyết Kiếm 4K cắt tập 3_Ngũ hành trận mở sát cơ trùng trùng"
+      ]
+     },
+     {
+      "baseTitle": "Bình Tung Hiệp Ảnh 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3
+      ],
+      "episodeCount": 3,
+      "videos": 3,
+      "examples": [
+       "Bình Tung Hiệp Ảnh 4K cắt tập 3_Tranh đoạt tấm bản đồ bí ẩn",
+       "Bình Tung Hiệp Ảnh 4K cắt tập 2_Chạm trán cừu nhân năm xưa",
+       "Bình Tung Hiệp Ảnh 4K cắt tập 1_Chung rượu độc khởi oán thù"
+      ]
+     },
+     {
+      "baseTitle": "Bước Qua Ranh Giới 2 cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Bước Qua Ranh Giới 2 cắt tập 5_Sự thật gây sốc về con gái ruột",
+       "Bước Qua Ranh Giới 2 cắt tập 4_Cô gái bí ẩn trở về đòi chia gia sản",
+       "Bước Qua Ranh Giới 2 cắt tập 3_Triệu tập người hôn mê làm chứng"
+      ]
+     },
+     {
+      "baseTitle": "Cạm Bẫy cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Cạm Bẫy cắt tập 7_Kẻ lập dị với bộ óc thiên tài",
+       "Cạm Bẫy cắt tập 6_Tưởng đoàn tụ lại bị chối bỏ",
+       "Cạm Bẫy cắt tập 5_Ván bài định đoạt sinh tử"
+      ]
+     },
+     {
+      "baseTitle": "Cẩm Y Vệ 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Cẩm Y Vệ 4K cắt tập 5_Mắc kế tiểu nhân rơi vào thế khó",
+       "Cẩm Y Vệ 4K cắt tập 4_Giỏi thôi chưa đủ tâm phải vô tình",
+       "Cẩm Y Vệ 4K cắt tập 3_Kỳ huấn luyện cẩm y vệ khắc nghiệt"
+      ]
+     },
+     {
+      "baseTitle": "Canh Bạc Cuộc Đời cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Canh Bạc Cuộc Đời cắt tập 4_Sự thù hận bóp nát một tình yêu",
+       "Canh Bạc Cuộc Đời cắt tập 3_Cứu vớt kẻ thua cược mất tay",
+       "Canh Bạc Cuộc Đời cắt tập 2_Ván bài căng não giữa các bậc thầy"
+      ]
+     },
+     {
+      "baseTitle": "Cảnh Sát Siêu Năng cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Cảnh Sát Siêu Năng cắt tập 5_Đánh đổi mạng sống cứu đồng đội",
+       "Cảnh Sát Siêu Năng cắt tập 4_Đơn độc giữa vòng vây tội phạm",
+       "Cảnh Sát Siêu Năng cắt tập 3_Viên đạn oan nghiệt cướp mất ba"
+      ]
+     },
+     {
+      "baseTitle": "Cảnh Sát Tài Ba cắt",
+      "episodesFound": [
+       1,
+       2,
+       3
+      ],
+      "episodeCount": 3,
+      "videos": 3,
+      "examples": [
+       "Cảnh Sát Tài Ba cắt tập 3_Manh mối đều chỉ về tên tay trong",
+       "Cảnh Sát Tài Ba cắt tập 2_Điều tra vụ tử vong bí ẩn của sếp cũ",
+       "Cảnh Sát Tài Ba cắt tập 1_Phát súng oan nghiệt ám ảnh một đời"
+      ]
+     },
+     {
+      "baseTitle": "Câu Chuyện Hiếu Thảo cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Câu Chuyện Hiếu Thảo cắt tập 7_Tận mắt chứng kiến cha bị bức tử",
+       "Câu Chuyện Hiếu Thảo cắt tập 6_Đế vương suýt đánh mất mẫu thân",
+       "Câu Chuyện Hiếu Thảo cắt tập 5_Hiến thân cứu cha khỏi lao ngục"
+      ]
+     },
+     {
+      "baseTitle": "Chân Mạng Thiên Sư cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Chân Mạng Thiên Sư cắt tập 5_Yêu nữ xuất thủ báo thù rửa hận",
+       "Chân Mạng Thiên Sư cắt tập 4_Dính kế điệu hổ ly sơn sa vào tử cục",
+       "Chân Mạng Thiên Sư cắt tập 3_Lời phán giả dối kết lương duyên"
+      ]
+     },
+     {
+      "baseTitle": "Chiêu Thức Võ Thuật cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Chiêu Thức Võ Thuật cắt tập 5_Huynh đệ cùng say đắm một giai nhân",
+       "Chiêu Thức Võ Thuật cắt tập 4_Mượn tay trừ địch ngư ông đắc lợi",
+       "Chiêu Thức Võ Thuật cắt tập 3_Trận chiến phân định đệ nhất thiên hạ"
+      ]
+     },
+     {
+      "baseTitle": "Chơi Với Ma cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Chơi Với Ma cắt tập 4_Vượt ngàn sóng gió trở lại bên anh",
+       "Chơi Với Ma cắt tập 3_Kẻ đến sau mang nhiều toan tính",
+       "Chơi Với Ma cắt tập 2_Chấp niệm cuối cùng chưa thể buông"
+      ]
+     },
+     {
+      "baseTitle": "Cuộc Chiến Hoa Hồng cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22
+      ],
+      "episodeCount": 22,
+      "videos": 22,
+      "examples": [
+       "Cuộc Chiến Hoa Hồng cắt tập 22_Mạng người rẻ rúng như quân tốt thí",
+       "Cuộc Chiến Hoa Hồng cắt tập 21_Kế ly gián khiến liên minh rạn nứt",
+       "Cuộc Chiến Hoa Hồng cắt tập 20_Báo thù mù quáng đồng minh ly tán"
+      ]
+     },
+     {
+      "baseTitle": "Cuồng Hiệp Thiên Kiều Ma Nữ 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Cuồng Hiệp Thiên Kiều Ma Nữ 4K cắt tập 5_Bức huyết thư mở màn đại họa",
+       "Cuồng Hiệp Thiên Kiều Ma Nữ 4K cắt tập 4_Ái nhân đứng sau huyết án gia tộc",
+       "Cuồng Hiệp Thiên Kiều Ma Nữ 4K cắt tập 3_Huynh đệ phút chốc hóa thù nhân"
+      ]
+     },
+     {
+      "baseTitle": "Cương Thi Phúc Tinh cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Cương Thi Phúc Tinh cắt tập 5_Cương thi thật buôn hàng cấm",
+       "Cương Thi Phúc Tinh cắt tập 4_Tà thuật trị nam nhân bạc tình",
+       "Cương Thi Phúc Tinh cắt tập 3_So tài một trận kết oán một đời"
+      ]
+     },
+     {
+      "baseTitle": "Cương Thi Tái Thế cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Cương Thi Tái Thế cắt tập 5_Lọt vào tầm ngắm của cương thi",
+       "Cương Thi Tái Thế cắt tập 4_Đạo sĩ quyết chiến với thất nữ quỷ",
+       "Cương Thi Tái Thế cắt tập 3_Phá thuật che mắt sự thật sáng tỏ"
+      ]
+     },
+     {
+      "baseTitle": "Cửu Giang Thập Nhị Phường cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "episodeCount": 15,
+      "videos": 15,
+      "examples": [
+       "Cửu Giang Thập Nhị Phường cắt tập 15_Vì lợi ích riêng hại cả người nhà",
+       "Cửu Giang Thập Nhị Phường cắt tập 14_Trong nội bộ xuất hiện 'chuột'",
+       "Cửu Giang Thập Nhị Phường cắt tập 13_Mối tình khiến cả nhà rối bời"
+      ]
+     },
+     {
+      "baseTitle": "Cửu Nguyệt Ưng Phi 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Cửu Nguyệt Ưng Phi 4K cắt tập 7_Cái giá phải trả cho sự trong sạch",
+       "Cửu Nguyệt Ưng Phi 4K cắt tập 6_Trở thành miếng mồi của kẻ xấu",
+       "Cửu Nguyệt Ưng Phi 4K cắt tập 5_Trúng kế dương đông kích tây"
+      ]
+     },
+     {
+      "baseTitle": "Đại Đường Danh Thám 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "episodeCount": 8,
+      "videos": 8,
+      "examples": [
+       "Đại Đường Danh Thám 4K cắt tập 8_Hành trình cứu người nguy hiểm",
+       "Đại Đường Danh Thám 4K cắt tập 7_Phát hiện thi thể trong đóng tro tàn",
+       "Đại Đường Danh Thám 4K cắt tập 6_Đoạt dạ minh châu bất thành"
+      ]
+     },
+     {
+      "baseTitle": "Đại Thái Giám cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "episodeCount": 10,
+      "videos": 10,
+      "examples": [
+       "Đại Thái Giám cắt tập 10_Dĩ hòa vi quý song phương đồng lợi",
+       "Đại Thái Giám cắt tập 9_Kẻ thù trở mặt thành đồng minh",
+       "Đại Thái Giám cắt tập 8_Phúc gia tác quái một tay che trời"
+      ]
+     },
+     {
+      "baseTitle": "Đạt Ma Sư Tổ 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Đạt Ma Sư Tổ 4K cắt tập 5_Dùng thân thử độc đổi lấy sinh cơ",
+       "Đạt Ma Sư Tổ 4K cắt tập 4_Cây ngay hóa cái gai trong mắt",
+       "Đạt Ma Sư Tổ 4K cắt tập 3_Lâm nghịch cảnh vì di nguyện sư phụ"
+      ]
+     },
+     {
+      "baseTitle": "Đệ Tử Hoàng Phi Hồng cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "episodeCount": 10,
+      "videos": 10,
+      "examples": [
+       "Đệ Tử Hoàng Phi Hồng cắt tập 10_Cô diệu xinh đẹp làm dê già động lòng",
+       "Đệ Tử Hoàng Phi Hồng cắt tập 9_Thiệp hồng đúng tên nàng sai tên anh",
+       "Đệ Tử Hoàng Phi Hồng cắt tập 8_Cậu ấm lâm cảnh màn trời chiếu đất"
+      ]
+     },
+     {
+      "baseTitle": "Định Mệnh cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Định Mệnh cắt tập 5_Đằng sau ánh hào quang của một idol",
+       "Định Mệnh cắt tập 4_Người thực thi pháp luật biến chất",
+       "Định Mệnh cắt tập 3_Vụ cướp xe châu báu đầy táo tợn"
+      ]
+     },
+     {
+      "baseTitle": "Đối Chứng cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      "episodeCount": 25,
+      "videos": 25,
+      "examples": [
+       "Đối Chứng cắt tập 25_Tình cảm biến thành động cơ tội ác",
+       "Đối Chứng cắt tập 24_Phóng viên biến thành tội phạm",
+       "Đối Chứng cắt tập 23_Gã mưu mô bỏ mạng trong hẻm vắng"
+      ]
+     },
+     {
+      "baseTitle": "Đội Điều Tra Đặc Biệt 2 cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Đội Điều Tra Đặc Biệt 2 cắt tập 4_Đi tập huấn ai ngờ chọc giận mèo tinh",
+       "Đội Điều Tra Đặc Biệt 2 cắt tập 3_Kẻ thủ ác cuối cùng cũng lộ diện",
+       "Đội Điều Tra Đặc Biệt 2 cắt tập 2_Truy đuổi gã tài xế taxi đáng nghi"
+      ]
+     },
+     {
+      "baseTitle": "Đường Vào Vô Tận cắt",
+      "episodesFound": [
+       1,
+       2,
+       3
+      ],
+      "episodeCount": 3,
+      "videos": 3,
+      "examples": [
+       "Đường Vào Vô Tận cắt tập 3_Chấp niệm khóa đường chuyển sinh",
+       "Đường Vào Vô Tận cắt tập 2_Lách khỏi lưỡi đao của công chúa",
+       "Đường Vào Vô Tận cắt tập 1_Trí Tuệ Tôn Giả luân hồi chuyển kiếp"
+      ]
+     },
+     {
+      "baseTitle": "Giai Nhân Kỳ Án cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Giai Nhân Kỳ Án cắt tập 5_Truy tìm cuộn băng chứa bằng chứng",
+       "Giai Nhân Kỳ Án cắt tập 4_Gã biến thái mượn danh tình yêu",
+       "Giai Nhân Kỳ Án cắt tập 3_Bỗng dưng thành nghi phạm mưu sát"
+      ]
+     },
+     {
+      "baseTitle": "Giữa Ngã Ba Đường cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Giữa Ngã Ba Đường cắt tập 5_Từ người được chọn đến kẻ bị loại",
+       "Giữa Ngã Ba Đường cắt tập 4_Lính quá lì buộc sếp phải tung chiêu",
+       "Giữa Ngã Ba Đường cắt tập 3_Thiết kế phế thải lại thành cầu nối"
+      ]
+     },
+     {
+      "baseTitle": "Hàn Sơn Tiềm Long cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Hàn Sơn Tiềm Long cắt tập 4_Dùng cách tà đạo truy ra chân tướng",
+       "Hàn Sơn Tiềm Long cắt tập 3_Binh bộ Thượng thư phơi thây giữa lộ",
+       "Hàn Sơn Tiềm Long cắt tập 2_Tân nương mất tích trong ngày đại hỷ"
+      ]
+     },
+     {
+      "baseTitle": "Hồ Sơ Tuyệt Mật cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Hồ Sơ Tuyệt Mật cắt tập 5_Giải mã bí ẩn người đã khuất tái xuất",
+       "Hồ Sơ Tuyệt Mật cắt tập 4_Đổi cả tính mạng truy tìm bảo tàng",
+       "Hồ Sơ Tuyệt Mật cắt tập 3_Thôi miên truy tìm ký ức then chốt"
+      ]
+     },
+     {
+      "baseTitle": "Hoán Đổi Chân Tướng cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Hoán Đổi Chân Tướng cắt tập 5_Ngăn chặn sư phụ nhúng chàm",
+       "Hoán Đổi Chân Tướng cắt tập 4_Những mối liên kết khó gọi tên",
+       "Hoán Đổi Chân Tướng cắt tập 3_Bí mật trở thành hiểm họa ngầm"
+      ]
+     },
+     {
+      "baseTitle": "Học Cảnh Truy Kích cắt",
+      "episodesFound": [
+       1,
+       2,
+       3
+      ],
+      "episodeCount": 3,
+      "videos": 3,
+      "examples": [
+       "Học Cảnh Truy Kích cắt tập 3_Thứ thuốc hủy hoại cả một đời người",
+       "Học Cảnh Truy Kích cắt tập 2_Dùng trẻ nhỏ vận chuyển hàng cấm",
+       "Học Cảnh Truy Kích cắt tập 1_Vừa tự do lại rơi vào vòng xoáy"
+      ]
+     },
+     {
+      "baseTitle": "Hồng Hy Quan 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Hồng Hy Quan 4K cắt tập 5_Lòng lang dạ sói rốt cuộc cũng bại lộ",
+       "Hồng Hy Quan 4K cắt tập 4_Một cái gật đầu vạn kiếp đau thương",
+       "Hồng Hy Quan 4K cắt tập 3_Vì đại nghĩa không tiếc thân mình"
+      ]
+     },
+     {
+      "baseTitle": "Khám Phá Huyền Bí cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "episodeCount": 20,
+      "videos": 20,
+      "examples": [
+       "Khám Phá Huyền Bí cắt tập 20_Tá thi hoàn hồn vạch trần tên ký sinh",
+       "Khám Phá Huyền Bí cắt tập 19_Phơi bày kẻ lợi dụng tâm linh trục lợi",
+       "Khám Phá Huyền Bí cắt tập 18_Bi kịch gia đình từ người thân thiết"
+      ]
+     },
+     {
+      "baseTitle": "Kungfu Phật Sơn cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "episodeCount": 8,
+      "videos": 8,
+      "examples": [
+       "Kungfu Phật Sơn cắt tập 8_Cậu ấm ngang bướng gặp thử thách",
+       "Kungfu Phật Sơn cắt tập 7_Đoàn viên hóa ra là dối trá",
+       "Kungfu Phật Sơn cắt tập 6_Chiêu thức phơi bày kẻ thủ ác"
+      ]
+     },
+     {
+      "baseTitle": "Lâm Xung 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "episodeCount": 10,
+      "videos": 10,
+      "examples": [
+       "Lâm Xung 4K cắt tập 10_Trốn vào cửa Phật nhưng vẫn “báo”",
+       "Lâm Xung 4K cắt tập 9_Răn đe sương sương ai dè lên hương",
+       "Lâm Xung 4K cắt tập 8_Cha chưa yên nghỉ con đã “lên thớt”"
+      ]
+     },
+     {
+      "baseTitle": "Lần Theo Dấu Vết cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Lần Theo Dấu Vết cắt tập 7_Oan có đầu nợ có chủ đến lúc kết sổ",
+       "Lần Theo Dấu Vết cắt tập 6_Một phút dại dột tan cửa nát nhà",
+       "Lần Theo Dấu Vết cắt tập 5_Lần ra kẻ tình nghi mưu hại ba"
+      ]
+     },
+     {
+      "baseTitle": "Liên Thành Quyết cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Liên Thành Quyết cắt tập 5_Tấn công vào tử huyệt địch thủ",
+       "Liên Thành Quyết cắt tập 4_Truy lùng kẻ đoạt bí kíp năm xưa",
+       "Liên Thành Quyết cắt tập 3_Phát giác mưu sâu của nhạc phụ"
+      ]
+     },
+     {
+      "baseTitle": "Lưỡng Diện Nhân cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Lưỡng Diện Nhân cắt tập 5_Duyên nghiệt từ gương mặt nàng",
+       "Lưỡng Diện Nhân cắt tập 4_Đối đầu kẻ từng chung tổ chức",
+       "Lưỡng Diện Nhân cắt tập 3_Kết bái với bản sao thai phụ từng hại"
+      ]
+     },
+     {
+      "baseTitle": "Mã Vĩnh Trinh: Dòng Máu Anh Hùng cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "episodeCount": 10,
+      "videos": 10,
+      "examples": [
+       "Mã Vĩnh Trinh: Dòng Máu Anh Hùng cắt tập 10_Bữa tiệc hội ngộ đoạt mệnh đại soái",
+       "Mã Vĩnh Trinh: Dòng Máu Anh Hùng cắt tập 9_Cuộc đào thoát đẫm máu để minh oan",
+       "Mã Vĩnh Trinh: Dòng Máu Anh Hùng cắt tập 8_Sau đêm bão biến thành tội phạm"
+      ]
+     },
+     {
+      "baseTitle": "Mã Vĩnh Trinh: Tranh Bá Bến Thượng Hải cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "episodeCount": 8,
+      "videos": 8,
+      "examples": [
+       "Mã Vĩnh Trinh: Tranh Bá Bến Thượng Hải cắt tập 8_Lá thăm dẫn xuống hoàng tuyền",
+       "Mã Vĩnh Trinh: Tranh Bá Bến Thượng Hải cắt tập 7_Tự gieo nghiệp thì gặt trái đắng",
+       "Mã Vĩnh Trinh: Tranh Bá Bến Thượng Hải cắt tập 6_Đơn thương độc mã đòi lại công bằng"
+      ]
+     },
+     {
+      "baseTitle": "Mẹ Chồng Khó Tính cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Mẹ Chồng Khó Tính cắt tập 5_Đích tôn xoay chuyển cục diện",
+       "Mẹ Chồng Khó Tính cắt tập 4_Nguyện gánh ô danh vì nương tử",
+       "Mẹ Chồng Khó Tính cắt tập 3_Tự lộ thân phận để cứu gia tộc"
+      ]
+     },
+     {
+      "baseTitle": "Mối Tình Thượng Hải cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Mối Tình Thượng Hải cắt tập 7_Mối tình ngang trái kết thúc dở dang",
+       "Mối Tình Thượng Hải cắt tập 6_Cái bẫy hoàn hảo cho kẻ phản bội",
+       "Mối Tình Thượng Hải cắt tập 5_Đúng người nhưng sai thời điểm"
+      ]
+     },
+     {
+      "baseTitle": "Người Tái Bản 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Người Tái Bản 4K cắt tập 4_Vượt qua cửa ải ba vợ tương lại",
+       "Người Tái Bản 4K cắt tập 3_Giấy không thể gói được lửa",
+       "Người Tái Bản 4K cắt tập 2_Con trai trở về khiến cha già lao đao"
+      ]
+     },
+     {
+      "baseTitle": "Nhân Quỷ Hồ Ly Tinh cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Nhân Quỷ Hồ Ly Tinh cắt tập 5_Dẫn cáo vào cửa họa loạn sư môn",
+       "Nhân Quỷ Hồ Ly Tinh cắt tập 4_Đánh cắp thân phận kết cục bi thảm",
+       "Nhân Quỷ Hồ Ly Tinh cắt tập 3_Thanh lý môn hộ nghịch đồ loạn môn"
+      ]
+     },
+     {
+      "baseTitle": "Nhất Kiếm Thần Châu 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Nhất Kiếm Thần Châu 4K cắt tập 5_Lĩnh ngộ tuyệt học trên tuyết sơn",
+       "Nhất Kiếm Thần Châu 4K cắt tập 4_Huyết chiến tranh đoạt kiếm phổ",
+       "Nhất Kiếm Thần Châu 4K cắt tập 3_Gia trang chìm trong nguy biến"
+      ]
+     },
+     {
+      "baseTitle": "Nhật Ký Nghề Bay 2 cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "episodeCount": 10,
+      "videos": 10,
+      "examples": [
+       "Nhật Ký Nghề Bay 2 cắt tập 10_Đồng lòng vươn tới tương lai rực rỡ",
+       "Nhật Ký Nghề Bay 2 cắt tập 9_Đột ngột bị tê liệt giữa đường hầm",
+       "Nhật Ký Nghề Bay 2 cắt tập 8_Trục trặc nhỏ vì chẳng nỡ rời xa"
+      ]
+     },
+     {
+      "baseTitle": "Nhật Nguyệt Thần Kiếm 4K II cắt",
+      "episodesFound": [
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Nhật Nguyệt Thần Kiếm 4K II cắt tập 8_Quyết giành búa thần giải nguyền ấn",
+       "Nhật Nguyệt Thần Kiếm 4K II cắt tập 7_Xác ướp rượt chạy té khói",
+       "Nhật Nguyệt Thần Kiếm 4K II cắt tập 6_Kim khóa nguyền ấn khai mở"
+      ]
+     },
+     {
+      "baseTitle": "Nữ Cảnh Tác Chiến cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "episodeCount": 10,
+      "videos": 10,
+      "examples": [
+       "Nữ Cảnh Tác Chiến cắt tập 10_Nghiệp vụ cảnh sát bị ma áp đảo",
+       "Nữ Cảnh Tác Chiến cắt tập 9_Sếp bị phát hiện bê bối động trời",
+       "Nữ Cảnh Tác Chiến cắt tập 8_Gia đình quyết chia uyên rẽ thúy"
+      ]
+     },
+     {
+      "baseTitle": "Nữ Điệp Viên Ngầm cắt",
+      "episodesFound": [
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Nữ Điệp Viên Ngầm cắt tập 25_Đến lúc thanh toán nợ máu",
+       "Nữ Điệp Viên Ngầm cắt tập 24_Người anh em tốt hy sinh",
+       "Nữ Điệp Viên Ngầm cắt tập 23_Bước trượt dài không lối thoát"
+      ]
+     },
+     {
+      "baseTitle": "Nữ Thần Công Lý cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      "episodeCount": 25,
+      "videos": 25,
+      "examples": [
+       "Nữ Thần Công Lý cắt tập 25_Gươm công lý xuyên thấu lòng mẹ",
+       "Nữ Thần Công Lý cắt tập 24_Xóa dấu vết để bảo vệ đứa con tội lỗi",
+       "Nữ Thần Công Lý cắt tập 23_Chủ nhân hung khí xuất đầu lộ diện"
+      ]
+     },
+     {
+      "baseTitle": "Nữ Thần Thám cắt",
+      "episodesFound": [
+       1,
+       2,
+       3
+      ],
+      "episodeCount": 3,
+      "videos": 3,
+      "examples": [
+       "Nữ Thần Thám cắt tập 3_Biến thành mồi nhử chính chồng mình",
+       "Nữ Thần Thám cắt tập 2_Màn tái dựng hiện trường nhục nhã",
+       "Nữ Thần Thám cắt tập 1_Bóng ma tội ác gieo rắc kinh hoàng"
+      ]
+     },
+     {
+      "baseTitle": "Pháp Sư Bất Đắc Dĩ phần 2 cắt",
+      "episodesFound": [
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ],
+      "episodeCount": 8,
+      "videos": 8,
+      "examples": [
+       "Pháp Sư Bất Đắc Dĩ phần 2 cắt tập 15_Giới hạn không nên vượt qua",
+       "Pháp Sư Bất Đắc Dĩ phần 2 cắt tập 14_Đối đấu với ác ma giành lại mẹ",
+       "Pháp Sư Bất Đắc Dĩ phần 2 cắt tập 13_Bản chất không thể thay đổi"
+      ]
+     },
+     {
+      "baseTitle": "Phi Nữ Chính Truyện cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Phi Nữ Chính Truyện cắt tập 5_Điều tra viên nhận cú sốc đầu đời",
+       "Phi Nữ Chính Truyện cắt tập 4_Lọt vào tầm ngắm của cảnh sát",
+       "Phi Nữ Chính Truyện cắt tập 3_Dùng siêu năng lực trị tiểu nhân"
+      ]
+     },
+     {
+      "baseTitle": "Phong Cách Đàn Ông cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Phong Cách Đàn Ông cắt tập 4_Hóa ma mới rõ bản chất của chồng",
+       "Phong Cách Đàn Ông cắt tập 3_Hồn ma quyết bám riết không buông",
+       "Phong Cách Đàn Ông cắt tập 2_Xác đổi chủ giới tính cũng đảo lộn"
+      ]
+     },
+     {
+      "baseTitle": "Quái Kiệt Siêu Hạng cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Quái Kiệt Siêu Hạng cắt tập 5_Màn phản kích của kẻ nằm vùng",
+       "Quái Kiệt Siêu Hạng cắt tập 4_Cửa ải cuối cùng trước giờ sinh tử",
+       "Quái Kiệt Siêu Hạng cắt tập 3_Vai diễn đánh cược cả mạng sống"
+      ]
+     },
+     {
+      "baseTitle": "Ranh Giới Thiện Ác cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Ranh Giới Thiện Ác cắt tập 5_Đối tượng tiến hành phi vụ lớn",
+       "Ranh Giới Thiện Ác cắt tập 4_Cài dân thường làm tay trong",
+       "Ranh Giới Thiện Ác cắt tập 3_Khóa vòng vây tóm gọn sát nhân"
+      ]
+     },
+     {
+      "baseTitle": "Sát Thủ Phục Thù 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Sát Thủ Phục Thù 4K cắt tập 5_Bàn cờ phục thù chính thức vận hành",
+       "Sát Thủ Phục Thù 4K cắt tập 4_Tay mơ bất đắc dĩ trở thành sát thủ",
+       "Sát Thủ Phục Thù 4K cắt tập 3_Sát thủ bí ẩn gieo rắc kinh hoàng"
+      ]
+     },
+     {
+      "baseTitle": "Sự Cám Dỗ Nguy Hiểm cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Sự Cám Dỗ Nguy Hiểm cắt tập 5_Người đẹp tung cú lừa chấn động",
+       "Sự Cám Dỗ Nguy Hiểm cắt tập 4_Đổi cả gia tài để gặp người lần cuối",
+       "Sự Cám Dỗ Nguy Hiểm cắt tập 3_Vì tiền mà tiếp cận bố đường"
+      ]
+     },
+     {
+      "baseTitle": "Thái Bình Thiên Quốc cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Thái Bình Thiên Quốc cắt tập 4_Người chí lớn gặp cảnh long đong",
+       "Thái Bình Thiên Quốc cắt tập 3_Kẻ thù chảy chung một dòng máu",
+       "Thái Bình Thiên Quốc cắt tập 2_Đêm định đoạt mạng tham quan"
+      ]
+     },
+     {
+      "baseTitle": "Thái Cực Trương Tam Phong 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Thái Cực Trương Tam Phong 4K cắt tập 5_Lọt vào tầm ngắm của kẻ tâm cơ",
+       "Thái Cực Trương Tam Phong 4K cắt tập 4_Một phen cứu mạng kết duyên sư đồ",
+       "Thái Cực Trương Tam Phong 4K cắt tập 3_Tầm sư gặp trúng cao nhân tham tài"
+      ]
+     },
+     {
+      "baseTitle": "Thần Quyền Vô Địch cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Thần Quyền Vô Địch cắt tập 5_Đại chiến tranh ngôi chân truyền",
+       "Thần Quyền Vô Địch cắt tập 4_Truyền nhân cuối cùng cũng bất lực",
+       "Thần Quyền Vô Địch cắt tập 3_Tiểu thư kiêu ngạo rước sói vào nhà"
+      ]
+     },
+     {
+      "baseTitle": "Thần Thám Phúc Lộc Thọ cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "episodeCount": 4,
+      "videos": 4,
+      "examples": [
+       "Thần Thám Phúc Lộc Thọ cắt tập 4_Cô gái làm nghề quét dọn ra đi bí ẩn",
+       "Thần Thám Phúc Lộc Thọ cắt tập 3_Sự thật lộ diện sau một lần chạm",
+       "Thần Thám Phúc Lộc Thọ cắt tập 2_Chân tướng nghi phạm dần lộ diện"
+      ]
+     },
+     {
+      "baseTitle": "Thanh Đao Huyền Bí 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Thanh Đao Huyền Bí 4K cắt tập 5_Cứu người đổi lấy họa sát thân",
+       "Thanh Đao Huyền Bí 4K cắt tập 4_Thân thế bảo đao chấn động võ lâm",
+       "Thanh Đao Huyền Bí 4K cắt tập 3_Huyết tẩy thiếu lâm đoạt bảo đao"
+      ]
+     },
+     {
+      "baseTitle": "Thành Phố Rực Rỡ cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ],
+      "episodeCount": 20,
+      "videos": 20,
+      "examples": [
+       "Thành Phố Rực Rỡ cắt tập 20_Huynh đệ tương tàn đến phút cuối",
+       "Thành Phố Rực Rỡ cắt tập 19_Vợ nhẫn tâm bán đứng chồng",
+       "Thành Phố Rực Rỡ cắt tập 18_Cuồng ghen hại cả bạn thân"
+      ]
+     },
+     {
+      "baseTitle": "Thiện Ác Phân Minh cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Thiện Ác Phân Minh cắt tập 7_Bái nhập môn hạ sư phụ địch",
+       "Thiện Ác Phân Minh cắt tập 6_Kết bạn với địch chờ thời cơ",
+       "Thiện Ác Phân Minh cắt tập 5_Mưu đồ tuyệt diệt khởi động"
+      ]
+     },
+     {
+      "baseTitle": "Thiên Nhược Hữu Tình cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Thiên Nhược Hữu Tình cắt tập 5_Đi cướp để đổi lấy mạng cháu trai",
+       "Thiên Nhược Hữu Tình cắt tập 4_Cuối cùng cũng chỉ là con tốt thí",
+       "Thiên Nhược Hữu Tình cắt tập 3_Sa chân vào vòng xoáy giang hồ"
+      ]
+     },
+     {
+      "baseTitle": "Thiên Sư Kỳ Môn 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Thiên Sư Kỳ Môn 4K cắt tập 7_Thôi miên người thương tự hủy",
+       "Thiên Sư Kỳ Môn 4K cắt tập 6_Lão thiên sư bị mỹ nhân phục kích",
+       "Thiên Sư Kỳ Môn 4K cắt tập 5_Thi thể xuất hiện trong đoàn hát"
+      ]
+     },
+     {
+      "baseTitle": "Thiếu Lâm Ngũ Tráng Sĩ 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3
+      ],
+      "episodeCount": 3,
+      "videos": 3,
+      "examples": [
+       "Thiếu Lâm Ngũ Tráng Sĩ 4K cắt tập 3_Trận giao phong định đoạt số phận",
+       "Thiếu Lâm Ngũ Tráng Sĩ 4K cắt tập 2_Ác bá gây loạn chọc nhầm cao thủ",
+       "Thiếu Lâm Ngũ Tráng Sĩ 4K cắt tập 1_Oan khuất từ một âm mưu vụng về"
+      ]
+     },
+     {
+      "baseTitle": "Thời Thế Tạo Vương cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Thời Thế Tạo Vương cắt tập 5_Thoát thân thất bại còn bị hãm hại",
+       "Thời Thế Tạo Vương cắt tập 4_Ôm oan chịu nhục nơi đất khách",
+       "Thời Thế Tạo Vương cắt tập 3_Nội ứng ngoại hợp hại trung lương"
+      ]
+     },
+     {
+      "baseTitle": "Thu Hương Và Đường Bá Hổ cắt",
+      "episodesFound": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 6,
+      "videos": 6,
+      "examples": [
+       "Thu Hương Và Đường Bá Hổ cắt tập 7_Thu Hương xuất giá thành thân",
+       "Thu Hương Và Đường Bá Hổ cắt tập 6_Phát hiện bùa nguyền người rơm",
+       "Thu Hương Và Đường Bá Hổ cắt tập 5_Đường Bá Hổ lật kèo bằng bức vẽ rùa"
+      ]
+     },
+     {
+      "baseTitle": "Thưa Ngài Thẩm Phán cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "episodeCount": 7,
+      "videos": 7,
+      "examples": [
+       "Thưa Ngài Thẩm Phán cắt tập 7_Đấu trí giành án nhẹ cho thân chủ",
+       "Thưa Ngài Thẩm Phán cắt tập 6_Nghề luật sư vẫn nặng định kiến giới",
+       "Thưa Ngài Thẩm Phán cắt tập 5_Món nợ năm xưa đến lúc thanh toán"
+      ]
+     },
+     {
+      "baseTitle": "Tiến Thoái Lưỡng Nan cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Tiến Thoái Lưỡng Nan cắt tập 5_Mải mê hơn thua bạn thân lãnh đủ",
+       "Tiến Thoái Lưỡng Nan cắt tập 4_Nội chiến tại gia đổ bộ công sở",
+       "Tiến Thoái Lưỡng Nan cắt tập 3_Một nhà hai nóc bố mẹ chia phe"
+      ]
+     },
+     {
+      "baseTitle": "Tiêu Thập Nhất Lang cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Tiêu Thập Nhất Lang cắt tập 5_Quyết báo huyết hận diệt môn",
+       "Tiêu Thập Nhất Lang cắt tập 4_Kẻ mạo danh gây họa võ lâm lộ diện",
+       "Tiêu Thập Nhất Lang cắt tập 3_Độc chưa giải lại vướng kiếp nạn"
+      ]
+     },
+     {
+      "baseTitle": "Tội Ác Không Nên Có cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      "episodeCount": 25,
+      "videos": 25,
+      "examples": [
+       "Tội Ác Không Nên Có cắt tập 25_Đôi bông tai phơi bày sự thật",
+       "Tội Ác Không Nên Có cắt tập 24_Người đâm sau lưng lại là bạn thân",
+       "Tội Ác Không Nên Có cắt tập 23_Vết máu trên chiếc xe bỏ lại giữa núi"
+      ]
+     },
+     {
+      "baseTitle": "Trạng Sư Hồ Đồ cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "episodeCount": 6,
+      "videos": 6,
+      "examples": [
+       "Trạng Sư Hồ Đồ cắt tập 6_Phá giải kỳ án trả lại công bằng",
+       "Trạng Sư Hồ Đồ cắt tập 5_Khám nghiệm lộ ra loạt nghi vấn",
+       "Trạng Sư Hồ Đồ cắt tập 4_Đêm tân hôn biến thành đại án"
+      ]
+     },
+     {
+      "baseTitle": "Trạng Sư Tống Thế Kiệt II cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Trạng Sư Tống Thế Kiệt II cắt tập 5_Ôm mối tư thù hãm hại người vô tội",
+       "Trạng Sư Tống Thế Kiệt II cắt tập 4_Bạch mã nắm giữ chìa khóa phá án",
+       "Trạng Sư Tống Thế Kiệt II cắt tập 3_Công đường đấu trí phơi bày sự thật"
+      ]
+     },
+     {
+      "baseTitle": "Tranh Quyền Đoạt Vị cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Tranh Quyền Đoạt Vị cắt tập 5_Nương nương uất hận quyên sinh",
+       "Tranh Quyền Đoạt Vị cắt tập 4_Bột nhan bóc trần hung thủ",
+       "Tranh Quyền Đoạt Vị cắt tập 3_Lấy xuất thân chèn ép nhân tài"
+      ]
+     },
+     {
+      "baseTitle": "Trương Bảo Tử cắt",
+      "episodesFound": [
+       1,
+       2,
+       3
+      ],
+      "episodeCount": 3,
+      "videos": 3,
+      "examples": [
+       "Trương Bảo Tử cắt tập 3_Đối mặt với tướng cướp huyền thoại",
+       "Trương Bảo Tử cắt tập 2_Niềm tin trao nhầm kẻ không xứng",
+       "Trương Bảo Tử cắt tập 1_Đập tan kế hoạch bắt cóc tinh vi"
+      ]
+     },
+     {
+      "baseTitle": "Truyền Thuyết Liêu Trai cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Truyền Thuyết Liêu Trai cắt tập 5_Đại kiếp định đoạt duyên phận",
+       "Truyền Thuyết Liêu Trai cắt tập 4_Thành tâm cảm động thần minh",
+       "Truyền Thuyết Liêu Trai cắt tập 3_Điên cuồng truy cầu trường sinh"
+      ]
+     },
+     {
+      "baseTitle": "Tứ Đại Danh Bổ 2_ Tái Xuất Giang Hồ 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Tứ Đại Danh Bổ 2_ Tái Xuất Giang Hồ 4K cắt tập 5_Cuộc tranh đoạt chức vị Thần Hầu",
+       "Tứ Đại Danh Bổ 2_ Tái Xuất Giang Hồ 4K cắt tập 4_Kẻ giật dây không còn ẩn mình",
+       "Tứ Đại Danh Bổ 2_ Tái Xuất Giang Hồ 4K cắt tập 3_Cao thủ liên tiếp ngã xuống đầy bí ẩn"
+      ]
+     },
+     {
+      "baseTitle": "Tứ Đại Danh Bổ 4K cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Tứ Đại Danh Bổ 4K cắt tập 5_Vô Tình gặp kiếp nạn khi truy án",
+       "Tứ Đại Danh Bổ 4K cắt tập 4_Mỹ nhân giăng bẫy khó lòng thoát",
+       "Tứ Đại Danh Bổ 4K cắt tập 3_Thù tình khiến nàng vô ưu hắc hóa"
+      ]
+     },
+     {
+      "baseTitle": "Ván Cờ Hôn Nhân cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      "episodeCount": 25,
+      "videos": 25,
+      "examples": [
+       "Ván Cờ Hôn Nhân cắt tập 25_Tay đã nhúng chàm chẳng thể trở lại",
+       "Ván Cờ Hôn Nhân cắt tập 24_Quen áp đặt đụng ai cũng muốn quản",
+       "Ván Cờ Hôn Nhân cắt tập 23_Nếm trải mùi vị phản bội từ bạn thân"
+      ]
+     },
+     {
+      "baseTitle": "Võ Lâm Hạnh Vận Tinh cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Võ Lâm Hạnh Vận Tinh cắt tập 5_Cướp dung mạo chiếm đoạt cuộc đời",
+       "Võ Lâm Hạnh Vận Tinh cắt tập 4_Giăng lưới tình bắt hồng nhan",
+       "Võ Lâm Hạnh Vận Tinh cắt tập 3_Đoạt người khỏi hôn lễ cưỡng ép"
+      ]
+     },
+     {
+      "baseTitle": "Võ Lâm Phục Sinh cắt",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "episodeCount": 5,
+      "videos": 5,
+      "examples": [
+       "Võ Lâm Phục Sinh cắt tập 5_Pha vạch mặt đi vào lòng đất",
+       "Võ Lâm Phục Sinh cắt tập 4_Kẻ mưu mô đụng trúng khắc tinh",
+       "Võ Lâm Phục Sinh cắt tập 3_Nội ứng tiết lộ thông tin cơ mật"
+      ]
+     }
+    ]
+   },
+   "tvbduyentinh": {
+    "videosScanned": 1230,
+    "pages": 41,
+    "truncated": true,
+    "looseSeries": [
+     {
+      "baseTitle": "lồng tiếng Những Người Tôi Từng Yêu",
+      "episodesFound": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20,
+       21,
+       22,
+       23,
+       24,
+       25
+      ],
+      "episodeCount": 25,
+      "videos": 25,
+      "examples": [
+       "Phim TVB lồng tiếng Những Người Tôi Từng Yêu tập 25/25 | Lâm Văn Long, Huỳnh Thúy Như | 2020",
+       "Phim TVB lồng tiếng Những Người Tôi Từng Yêu tập 24/25 | Lâm Văn Long, Huỳnh Thúy Như | 2020",
+       "Phim TVB lồng tiếng Những Người Tôi Từng Yêu tập 23/25 | Lâm Văn Long, Huỳnh Thúy Như | 2020"
+      ]
+     }
+    ]
+   },
+   "rapphimso9": {
+    "videosScanned": 319,
+    "pages": 11,
+    "truncated": false,
+    "looseSeries": []
+   },
+   "tvblivecung": {
+    "videosScanned": 1230,
+    "pages": 41,
+    "truncated": true,
+    "looseSeries": []
+   }
+  }
+ }
 }
