@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-12T01:03:36Z",
+ "generatedAt": "2026-12-12T11:17:32Z",
  "forFile": "tvb-yt.json",
- "fileGeneratedAt": "2026-12-12T01:03:35Z",
+ "fileGeneratedAt": "2026-12-12T11:17:31Z",
  "seriesInFile": 1112,
  "seriesInPreviousFile": 1112,
  "guard": {
@@ -2747,6 +2747,10 @@
     }
    ],
    "goneFromTab": [
+    {
+     "pid": "PLirxsEkduv0Py4kcrEYQuT2POGBmfUrR_",
+     "title": "Tình Đã Vội Bay"
+    },
     {
      "pid": "PL5zWu0xHUg3HGGmHkuPULXzdAk_S5gnMs",
      "title": "Thiên Long Bát Bộ 1997 (TVB)"
@@ -8384,8 +8388,24 @@
    "inFile": true
   }
  ],
- "newAdditions": [],
- "removedFromFile": [],
+ "newAdditions": [
+  {
+   "pid": "PLcAMQhBkN9Ss",
+   "title": "Tình Đã Vội Bay",
+   "channel": "TVB_Vietnam",
+   "tier": "gold",
+   "episodes": 20
+  }
+ ],
+ "removedFromFile": [
+  {
+   "pid": "PLirxsEkduv0Py4kcrEYQuT2POGBmfUrR_",
+   "title": "Tình Đã Vội Bay",
+   "channel": "TVB_Vietnam",
+   "tier": "gold",
+   "reason": "gone: playlist no longer appears on any channel tab"
+  }
+ ],
  "dedupe": {
   "removed": [
    {
@@ -8441,7 +8461,7 @@
     "title": "Thử Thách Nghiệt Ngã (phần 1)",
     "channel": "TVB_Vietnam",
     "tier": "free",
-    "episodes": 6,
+    "episodes": 7,
     "keptPid": "PLbblaL79PhRE",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -8525,7 +8545,7 @@
     "title": "Tình Yêu Không Ranh Giới",
     "channel": "tvbduyentinh",
     "tier": "free",
-    "episodes": 17,
+    "episodes": 18,
     "keptPid": "PLV7lKNQfdlJI",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -13673,7 +13693,7 @@
     "title": "Mối Tình Nồng Thắm II",
     "channel": "tvbduyentinh",
     "tier": "free",
-    "episodes": 23,
+    "episodes": 24,
     "keptPid": "PLirxsEkduv0M3AUsp6BF0496V2d4Es4ln",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -14009,7 +14029,7 @@
     "title": "Ngọn Lửa Trắng",
     "channel": "tvblivecung",
     "tier": "free",
-    "episodes": 17,
+    "episodes": 19,
     "keptPid": "PLirxsEkduv0M4AD23t8zOE6msSaH4cMe9",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -16037,7 +16057,7 @@
     "title": "Tiêu Thập Nhất Lang",
     "channel": "TVB_Vietnam",
     "tier": "free",
-    "episodes": 7,
+    "episodes": 8,
     "keptPid": "PLirxsEkduv0OoN3C4suwC6gyJvbJRSzkA",
     "keptChannel": "TVB_Vietnam",
     "keptTier": "gold",
@@ -19093,12 +19113,260 @@
  "warnings": {
   "suspiciousPartialFetches": [
    {
+    "pid": "PLirxsEkduv0PO-SLlBjafR1Ql9WRLMwtJ",
+    "tier": "members",
+    "channel": "TVB_Vietnam",
+    "title": "[Thành Viên Bạc] Bao La Vùng Trời",
+    "episodeCount": 40,
+    "fetched": 35
+   },
+   {
+    "pid": "PLb5rx0NzV9AA",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Thử Thách Nghiệt Ngã (phần 1)",
+    "episodeCount": 51,
+    "fetched": 7
+   },
+   {
+    "pid": "PLDck9IWiPRso",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Tiêu Thập Nhất Lang",
+    "episodeCount": 20,
+    "fetched": 8
+   },
+   {
+    "pid": "PLirxsEkduv0OYZP7X4vDbs5IS63m50ooi",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Giới thiệu",
+    "episodeCount": 6,
+    "fetched": 5
+   },
+   {
+    "pid": "PLirxsEkduv0PD877paa2Ui_9cWYXMvh5e",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đô Thị Kinh Hoàng",
+    "episodeCount": 8,
+    "fetched": 4
+   },
+   {
+    "pid": "PLirxsEkduv0PvcGv3r2lyuWHTrlklK3nE",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đường Vào Vô Tận",
+    "episodeCount": 20,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0NBE3aWfnFdVlmaDWw321IE",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Cut Bằng Chứng Thép VI",
+    "episodeCount": 13,
+    "fetched": 10
+   },
+   {
+    "pid": "PLirxsEkduv0My4b1L5rNvAwU1Zg2ffrHL",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Tình Duyên Gõ Cửa",
+    "episodeCount": 21,
+    "fetched": 18
+   },
+   {
+    "pid": "PLirxsEkduv0MB8Cw0bQmr1okJQqM2Ecz0",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Nhật Ký Nghề Bay",
+    "episodeCount": 2,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0OGCsa9LD6ExUcF05jF8aUb",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Xa Thi Mạn - Nữ hoàng tái xuất",
+    "episodeCount": 204,
+    "fetched": 81
+   },
+   {
+    "pid": "PLirxsEkduv0O4YMGD9CytFoHrl-AuBR7i",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Hồng Hy Quan",
+    "episodeCount": 30,
+    "fetched": 24
+   },
+   {
+    "pid": "PLirxsEkduv0Nz31sHbolAt8_NMhgB_Xp8",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Tổng hợp] Người Đẹp Vào Bếp",
+    "episodeCount": 6,
+    "fetched": 4
+   },
+   {
+    "pid": "PLirxsEkduv0OvmcvkhaMzQ_vhev0GhzKJ",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "PHIM LẺ CUỐI TUẦN",
+    "episodeCount": 58,
+    "fetched": 7
+   },
+   {
+    "pid": "PLirxsEkduv0PhnZz5Rddnxg0Vt5pVsSP7",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Cánh Cửa Bí Mật",
+    "episodeCount": 3,
+    "fetched": 2
+   },
+   {
+    "pid": "PLirxsEkduv0MeVEnxaf_tsr4NR1A9HZdp",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Cổ Trang TVB] Trạng Sư Tống Thế Kiệt",
+    "episodeCount": 29,
+    "fetched": 24
+   },
+   {
+    "pid": "PLirxsEkduv0MmtF6fhthvUfFlUkiiFdXF",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Cổ Trang TVB] Rượu Đắng Tình Nồng",
+    "episodeCount": 25,
+    "fetched": 10
+   },
+   {
+    "pid": "PLirxsEkduv0NtsKTbUxg7MH_3MqjvnTkL",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Short",
+    "episodeCount": 14,
+    "fetched": 5
+   },
+   {
+    "pid": "PLirxsEkduv0N1xSWsLoNUfxdHjMuDUNhg",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Tòa Án Lương Tâm (Đặc sắc)",
+    "episodeCount": 59,
+    "fetched": 15
+   },
+   {
+    "pid": "PLirxsEkduv0Ncah8HFbuMA2kQsSvPTnNM",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "[Phim Tình Cảm TVB] Truy Tìm Nàng Giọng Cao",
+    "episodeCount": 11,
+    "fetched": 1
+   },
+   {
+    "pid": "PLirxsEkduv0MItlRWrerUzKT0-a59hfTs",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "LIVESTREAM",
+    "episodeCount": 66,
+    "fetched": 58
+   },
+   {
+    "pid": "PLirxsEkduv0P5CO7ggLHD7URt5zU0511p",
+    "tier": "free",
+    "channel": "TVB_Vietnam",
+    "title": "Đoạn phim đặc sắc",
+    "episodeCount": 97,
+    "fetched": 17
+   },
+   {
+    "pid": "PLf9R6EtlG0c4",
+    "tier": "free",
+    "channel": "tvbsitcomvietnam",
+    "title": "Mái Ấm Gia Đình Phần 2",
+    "episodeCount": 96,
+    "fetched": 59
+   },
+   {
+    "pid": "PLFonfYD05-8c",
+    "tier": "free",
+    "channel": "tvb_kenhkinhdien",
+    "title": "Anh Hùng Phật Sơn 4K",
+    "episodeCount": 19,
+    "fetched": 16
+   },
+   {
+    "pid": "PLH1uYxffcd1Y",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Trái Bí Lớn",
+    "episodeCount": 20,
+    "fetched": 5
+   },
+   {
+    "pid": "PLVY6WCT1_gMVmNIiweCE1SIp90c55Utdo",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Vietsub] TVB Show",
+    "episodeCount": 4,
+    "fetched": 3
+   },
+   {
+    "pid": "PLVY6WCT1_gMVeJjAT_WpV5XpHxspINdWw",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Vietsub] TVB Awards 2025",
+    "episodeCount": 5,
+    "fetched": 4
+   },
+   {
+    "pid": "PLVY6WCT1_gMUbSLNcbEhJohorMphS4Vso",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "[Phim Đài Loan] Đường Về Nhà",
+    "episodeCount": 34,
+    "fetched": 29
+   },
+   {
     "pid": "PLVY6WCT1_gMUqJh_hNp2tkQTf_Px0HtUM",
     "tier": "free",
     "channel": "tvbtuyentapdacsac",
     "title": "Danh Tiếng Gia Tộc II",
     "episodeCount": 46,
     "fetched": 40
+   },
+   {
+    "pid": "PLVY6WCT1_gMVpYu8vT88eg68PNx6WVls2",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Mái Ấm Gia Đình",
+    "episodeCount": 9,
+    "fetched": 7
+   },
+   {
+    "pid": "PLVY6WCT1_gMU-puqVvO7SAjxUICFoyo2F",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Loan Đao Phục Hận (Short)",
+    "episodeCount": 5,
+    "fetched": 3
+   },
+   {
+    "pid": "PLVY6WCT1_gMUG-Ed79IQHuU9qbUgiC06E",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "Mái Ấm Gia Đình phần 4",
+    "episodeCount": 1953,
+    "fetched": 1359
+   },
+   {
+    "pid": "PLVY6WCT1_gMVeO00hkXdptc9ycFtkxaWZ",
+    "tier": "free",
+    "channel": "tvbtuyentapdacsac",
+    "title": "GIẢI CỨU KHẨN CẤP",
+    "episodeCount": 5,
+    "fetched": 4
    },
    {
     "pid": "PLRpNcfK_fX7Y",
@@ -19109,6 +19377,30 @@
     "fetched": 4
    },
    {
+    "pid": "PLKOOaCmB7pZw",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Tình Yêu Không Ranh Giới",
+    "episodeCount": 30,
+    "fetched": 18
+   },
+   {
+    "pid": "PLM6o0aTbulEE",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Mối Tình Nồng Thắm II",
+    "episodeCount": 32,
+    "fetched": 24
+   },
+   {
+    "pid": "PLSGhKSrtMCyA",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Phong Cách Đàn Ông",
+    "episodeCount": 20,
+    "fetched": 8
+   },
+   {
     "pid": "PLrc2zkv68n0UFqAb6IhVB7SCaSA_2kqLP",
     "tier": "free",
     "channel": "tvbduyentinh",
@@ -19117,20 +19409,44 @@
     "fetched": 28
    },
    {
+    "pid": "PLrc2zkv68n0VTHUfHzP6Q6Fn6xI7lnv1r",
+    "tier": "free",
+    "channel": "tvbduyentinh",
+    "title": "Kim Thạch Lương Duyên",
+    "episodeCount": 33,
+    "fetched": 20
+   },
+   {
     "pid": "PL__iePJoW80IYnWTz-JayFcEoNRqenY-Z",
     "tier": "free",
     "channel": "rapphimso9",
     "title": "Phim điện ảnh Mei Ah",
     "episodeCount": 159,
     "fetched": 94
+   },
+   {
+    "pid": "PL__iePJoW80Lt4DlzjZMTJhCsLBY2q-E6",
+    "tier": "free",
+    "channel": "rapphimso9",
+    "title": "TVB Movie",
+    "episodeCount": 258,
+    "fetched": 173
+   },
+   {
+    "pid": "PL__iePJoW80IWsPvYBdsl4ASsqO_HjWCk",
+    "tier": "free",
+    "channel": "rapphimso9",
+    "title": "Phim Cuối Tuần",
+    "episodeCount": 173,
+    "fetched": 66
    }
   ]
  },
  "looseVideos": {
-  "generatedAt": "2026-12-11T11:13:20Z",
+  "generatedAt": "2026-12-12T11:13:02Z",
   "channels": {
    "TVB_Vietnam": {
-    "videosScanned": 510,
+    "videosScanned": 526,
     "pages": 41,
     "truncated": true,
     "looseSeries": []
@@ -19341,8 +19657,6 @@
      {
       "baseTitle": "Mái Ấm Gia Đình (Come Home Love) phần 1",
       "episodesFound": [
-       525,
-       526,
        527,
        528,
        529,
@@ -19621,8 +19935,8 @@
        803,
        804
       ],
-      "episodeCount": 279,
-      "videos": 279,
+      "episodeCount": 277,
+      "videos": 277,
       "examples": [
        "Mái Ấm Gia Đình (Come Home Love) phần 1 | tập 804/804 | Lưu Đan, Lê Nặc Ý, Từ Vinh | TVB",
        "Mái Ấm Gia Đình (Come Home Love) phần 1 | tập 803/804 | Lưu Đan, Lê Nặc Ý, Từ Vinh | TVB",
@@ -19747,14 +20061,16 @@
        917,
        918,
        919,
-       920
+       920,
+       921,
+       922
       ],
-      "episodeCount": 116,
-      "videos": 58,
+      "episodeCount": 118,
+      "videos": 59,
       "examples": [
+       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 921+922 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
        "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 919+920 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
-       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 917+918 | Trương Kế Thông | Huỳnh Thúy Như | TVB",
-       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 915+916 | Trương Kế Thông | Huỳnh Thúy Như | TVB"
+       "Mái Ấm Gia Đình phần 2 (Come Home Love 2)  Tập 917+918 | Trương Kế Thông | Huỳnh Thúy Như | TVB"
       ]
      },
      {
@@ -20078,14 +20394,15 @@
        317,
        318,
        319,
-       320
+       320,
+       321
       ],
-      "episodeCount": 319,
-      "videos": 319,
+      "episodeCount": 320,
+      "videos": 320,
       "examples": [
+       "Phim TVB Nghĩa Nặng Tình Thâm 321 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
        "Phim TVB Nghĩa Nặng Tình Thâm 320 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
-       "Phim TVB Nghĩa Nặng Tình Thâm 319 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy",
-       "Phim TVB Nghĩa Nặng Tình Thâm 318 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy"
+       "Phim TVB Nghĩa Nặng Tình Thâm 319 | Lưu Đan | Lý Tư Kỳ | Tiết Gia Yến |Quách Khả Doanh | Lưu Khải Uy"
       ]
      },
      {
@@ -20817,14 +21134,15 @@
        19,
        20,
        21,
-       22
+       22,
+       23
       ],
-      "episodeCount": 22,
-      "videos": 22,
+      "episodeCount": 23,
+      "videos": 23,
       "examples": [
+       "Cuộc Chiến Hoa Hồng cắt tập 23_Vật kỷ niệm hé lộ sự thật động trời",
        "Cuộc Chiến Hoa Hồng cắt tập 22_Mạng người rẻ rúng như quân tốt thí",
-       "Cuộc Chiến Hoa Hồng cắt tập 21_Kế ly gián khiến liên minh rạn nứt",
-       "Cuộc Chiến Hoa Hồng cắt tập 20_Báo thù mù quáng đồng minh ly tán"
+       "Cuộc Chiến Hoa Hồng cắt tập 21_Kế ly gián khiến liên minh rạn nứt"
       ]
      },
      {
@@ -21581,20 +21899,20 @@
       "episodesFound": [
        1,
        2,
-       3
+       3,
+       4
       ],
-      "episodeCount": 3,
-      "videos": 3,
+      "episodeCount": 4,
+      "videos": 4,
       "examples": [
+       "Nữ Thần Thám cắt tập 4_Màn đêm trở thành cơn ác mộng",
        "Nữ Thần Thám cắt tập 3_Biến thành mồi nhử chính chồng mình",
-       "Nữ Thần Thám cắt tập 2_Màn tái dựng hiện trường nhục nhã",
-       "Nữ Thần Thám cắt tập 1_Bóng ma tội ác gieo rắc kinh hoàng"
+       "Nữ Thần Thám cắt tập 2_Màn tái dựng hiện trường nhục nhã"
       ]
      },
      {
       "baseTitle": "Pháp Sư Bất Đắc Dĩ phần 2 cắt",
       "episodesFound": [
-       8,
        9,
        10,
        11,
@@ -21603,8 +21921,8 @@
        14,
        15
       ],
-      "episodeCount": 8,
-      "videos": 8,
+      "episodeCount": 7,
+      "videos": 7,
       "examples": [
        "Pháp Sư Bất Đắc Dĩ phần 2 cắt tập 15_Giới hạn không nên vượt qua",
        "Pháp Sư Bất Đắc Dĩ phần 2 cắt tập 14_Đối đấu với ác ma giành lại mẹ",
@@ -21917,15 +22235,14 @@
      {
       "baseTitle": "Thu Hương Và Đường Bá Hổ cắt",
       "episodesFound": [
-       2,
        3,
        4,
        5,
        6,
        7
       ],
-      "episodeCount": 6,
-      "videos": 6,
+      "episodeCount": 5,
+      "videos": 5,
       "examples": [
        "Thu Hương Và Đường Bá Hổ cắt tập 7_Thu Hương xuất giá thành thân",
        "Thu Hương Và Đường Bá Hổ cắt tập 6_Phát hiện bùa nguyền người rơm",
@@ -22258,7 +22575,7 @@
     ]
    },
    "rapphimso9": {
-    "videosScanned": 319,
+    "videosScanned": 320,
     "pages": 11,
     "truncated": false,
     "looseSeries": []
